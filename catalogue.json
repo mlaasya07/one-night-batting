@@ -15,7 +15,8 @@
     "Lab_Codes",
     "PYQs",
     "Keys",
-    "ZtoA files"
+    "ZtoA files",
+    "Placement_Cell"
   ],
   "exclude": [
     "ZtoA files/Test_Files"
@@ -65,7 +66,8 @@
 
     "ZtoA files/Calendars": "Academic Calendars",
     "ZtoA files/R22_Syllabus": "R22 Syllabus",
-    "ZtoA files/Templates": "Templates"
+    "ZtoA files/Templates": "Templates",
+    "Placement_Cell": "Placement Cell"
   },
   "entries": {
 
@@ -433,6 +435,9 @@
     "ZtoA files/R22_Syllabus/3rd_4 th year B.Tech CSE DS.docx": { "name": "Syllabus-3rd–4th year B.Tech CSE DS" },
     "ZtoA files/R22_Syllabus/3rd_4 th year B.Tech CSE V1.docx": { "name": "Syllabus-3rd–4th year B.Tech CSE V1" },
     "ZtoA files/Templates/images-removebg-preview.png": { "name": "Template Image-images-removebg-preview" },
-    "ZtoA files/Templates/PRC-I_Presentation_Template.pptx": { "name": "PRC I Presentation Template" }
+    "ZtoA files/Templates/PRC-I_Presentation_Template.pptx": { "name": "PRC I Presentation Template" },
+    
+    "Placement_Cell/Numpy1_LectureNotes.pdf": { "name": "Numpy1 Lecture Notes" },
+    "Placement_Cell/Numpy2_LectureNotes.pdf": { "name": "Numpy2 Lecture Notes" }
   }
 }
