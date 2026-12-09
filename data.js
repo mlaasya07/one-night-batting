@@ -8,7 +8,7 @@
     id        unique, URL-safe key
     name      title shown on the card
     subject   subject label (searchable)
-    category  collection id in index.html: CSE | DS | Lab_Codes | PYQs | Keys | ZtoA files
+    category  collection id in index.html: CSE | DS | Lab_Codes | PYQs | Keys | ZtoA files | Placement_Cell
     path      path relative to this folder, using forward slashes
     size      file size in bytes
     githubOnly: true  -> no preview; the card links to download the file from GitHub
@@ -2960,5 +2960,23 @@ window.ARCHIVE_DOCUMENTS = [
     category: "ZtoA files",
     path: "ZtoA files/Templates/PRC-I_Presentation_Template.pptx",
     size: 8505931
+  },
+
+  // ── Placement_Cell · Placement Cell 2026 ────────────────────────
+  {
+    id: "placement-cell-numpy1-lecturenotes-pdf",
+    name: "Numpy1 Lecture Notes",
+    subject: "Placement Cell (2026)",
+    category: "Placement_Cell",
+    path: "Placement_Cell/Numpy1_LectureNotes.pdf",
+    size: 398095
+  },
+  {
+    id: "placement-cell-numpy2-lecturenotes-pdf",
+    name: "Numpy2 Lecture Notes",
+    subject: "Placement Cell (2026)",
+    category: "Placement_Cell",
+    path: "Placement_Cell/Numpy2_LectureNotes.pdf",
+    size: 499915
   }
 ];
