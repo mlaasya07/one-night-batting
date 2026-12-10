@@ -27,7 +27,8 @@
     "CSE/3rdyrSem2/NLP": "Natural Language Processing (NLP)",
 
     "CSE/4thyrSem1/CNS": "Cryptography & Network Security (CNS)",
-    "CSE/4thyrSem1/CompilerDesign": "Compiler Design",
+    "CSE/4thyrSem1/BlockChainTechnology": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/CompilerDesign": "Compiler Design (CD)",
     "CSE/4thyrSem1/DM": "Data Mining (DM)",
 
     "DS/2ndyrSem1/COA": "Computer Organization & Architecture (COA)",
@@ -59,12 +60,14 @@
     "DS/4thyrSem1/Natural_Language_Processing": "Natural Language Processing (NLP)",
     "DS/4thyrSem1/Predictive_Analysis": "Predictive Analysis (PA)",
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics": "Web & Social Media Analytics (WSMA)",
+    "DS/4thyrSem2/BlockChainTechnology": "Blockchain Technology (BCT)",
 
     "Lab_Codes": "Lab Codes",
 
     "PYQs/2023-2027 batch papers/CSE": "Natural Language Processing (NLP)",
 
     "ZtoA files/Calendars": "Academic Calendars",
+    "ZtoA files/Final_Year_Project/2023-2027": "Final Year Project",
     "ZtoA files/R22_Syllabus": "R22 Syllabus",
     "ZtoA files/Templates": "Templates",
     "Placement_Cell": "Placement Cell 2026"
@@ -123,6 +126,10 @@
     "CSE/4thyrSem1/CNS/SMIME.pdf": { "name": "CNS-SMIME" },
     "CSE/4thyrSem1/CNS/studyMaterial_LastUnits.pdf": { "name": "CNS-Study Material Last Units" },
     "CSE/4thyrSem1/CNS/unit 5 cns_casestudy_notes.pdf": { "name": "Unit 5 CNS casestudy notes" },
+    "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx": { "name": "Blockchain Units III to V Notes with Diagrams" },
+    "CSE/4thyrSem1/BlockChainTechnology/blockchain-technology(TextBook).pdf": { "name": "Blockchain Technology Textbook" },
+    "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx": { "name": "Blockchain Units III to V Notes with Diagrams" },
+    "DS/4thyrSem2/BlockChainTechnology/blockchain-technology(TextBook).pdf": { "name": "Blockchain Technology Textbook" },
     "CSE/4thyrSem1/CompilerDesign/CD QB mid-2.pdf": { "name": "CD QB mid 2" },
     "CSE/4thyrSem1/CompilerDesign/CD-QUESTION BANK-MID-1.pdf": { "name": "CD QUESTION BANK MID 1" },
     "CSE/4thyrSem1/CompilerDesign/UNIT-2 Parsers.pdf": { "name": "Compiler Design-UNIT 2 Parsers" },
@@ -333,6 +340,7 @@
     "DS/4thyrSem1/Cloud_Computing/cloud.pdf": { "name": "Cloud Computing-Cloud" },
     "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Complete_Notes (1).docx": { "name": "Cloud Computing Complete Notes (copy)" },
     "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Complete_Notes.docx": { "name": "Cloud Computing Complete Notes" },
+    "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Notes_Units_3B_to_5B.docx": { "name": "Cloud Computing Notes Units 3B to 5B" },
     "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Part_B_All_60.docx": { "name": "Cloud Computing Part B All 60" },
     "DS/4thyrSem1/Cloud_Computing/SOA as Technology Drivers for Cloud Computing.pdf": { "name": "SOA as Technology Drivers for Cloud Computing" },
     "DS/4thyrSem1/Cloud_Computing/web 2.0 and 3.0.pptx": { "name": "Cloud Computing-Web 2.0 and 3.0" },
@@ -343,6 +351,7 @@
     "DS/4thyrSem1/Data_Mining/fp-growth-algorithm-example-problems.pdf": { "name": "Data Mining-Fp growth algorithm example problems" },
     "DS/4thyrSem1/Data_Mining/KNN .pdf": { "name": "Data Mining-KNN" },
     "DS/4thyrSem1/Data_Mining/NeuralNetworks .pdf": { "name": "Data Mining-Neural Networks" },
+    "DS/4thyrSem1/Data_Mining/PJ_Guide_DM_Mid-2.docx": { "name": "Data Mining Project Guide - Mid 2" },
     "DS/4thyrSem1/Data_Mining/Rule Based Classification.pdf": { "name": "Data Mining-Rule Based Classification" },
     "DS/4thyrSem1/Data_Mining/Unit 4 ClusterAnalysis  Short notes.pdf": { "name": "Data Mining-Unit 4 Cluster Analysis Short notes" },
     "DS/4thyrSem1/Data_Mining/Unit -1 Data Mining Lec-1.pptx": { "name": "Unit 1 Data Mining Lec 1" },
@@ -424,6 +433,10 @@
 
     "ZtoA files/Calendars/2nd_3rd_4th_Academic_calendar_2026-27_V1.docx": { "name": "2nd–3rd–4th Academic calendar 2026-27 V1" },
     "ZtoA files/Calendars/AcademicCalendar2025-26.pdf": { "name": "Academic Calendar 2025-26" },
+    "ZtoA files/Final_Year_Project/2023-2027/Major Project Stage 1 – Review 2 Student Guidelines (1).pdf": { "name": "Major Project Stage 1 - Review 2 Student Guidelines" },
+    "ZtoA files/Final_Year_Project/2023-2027/Project Stage 2 Tentative Schedule.pdf": { "name": "Project Stage 2 Tentative Schedule" },
+    "ZtoA files/Final_Year_Project/2023-2027/Project Stage1 Sample Format.docx": { "name": "Project Stage 1 Sample Format" },
+    "ZtoA files/Final_Year_Project/2023-2027/Stage 1 Viva Schedule.pdf": { "name": "Stage 1 Viva Schedule" },
     "ZtoA files/R22_Syllabus/1st year B.Tech CSAM.docx": { "name": "Syllabus-1st year B.Tech CSAM" },
     "ZtoA files/R22_Syllabus/1st year B.Tech CSE AIML.docx": { "name": "Syllabus-1st year B.Tech CSE AIML" },
     "ZtoA files/R22_Syllabus/1st year B.Tech CSE DS.docx": { "name": "Syllabus-1st year B.Tech CSE DS" },

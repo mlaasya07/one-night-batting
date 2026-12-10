@@ -2,8 +2,9 @@
 /*
   Rebuilds data.js from the folders in this repository.
 
-    node tools/build-data.mjs            # run from the repo root (or anywhere)
-    node tools/build-data.mjs <folder>   # build for another folder (testing)
+    node tools/build-data.mjs                 # run from the repo root (or anywhere)
+    node tools/build-data.mjs <folder>        # build for another folder (testing)
+    node tools/build-data.mjs --check         # verify data.js without changing it
 
   What it does
     - lists every PDF / PPT(X) / DOC(X) / TXT / MD / image / ZIP under the collection folders
@@ -20,8 +21,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = process.argv[2]
-  ? path.resolve(process.argv[2])
+const args = process.argv.slice(2);
+const checkOnly = args.includes('--check');
+const requestedRoot = args.find(arg => arg !== '--check');
+const ROOT = requestedRoot
+  ? path.resolve(requestedRoot)
   : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue.json'), 'utf8'));
 
@@ -37,6 +41,7 @@ const folderSubjects = cfg.subjects || {};
 
 // ---------- walk ----------
 const files = [];
+const unknownCategories = [];
 (function walk(dir, rel) {
   const items = fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name));
   for (const it of items) {
@@ -47,6 +52,7 @@ const files = [];
       if (!rel && !categories.includes(it.name)) {
         // top-level folder that is not a collection (tools, .github, etc.)
         if (['tools'].includes(it.name)) continue;
+        unknownCategories.push(it.name);
         console.warn(`! Unknown top-level folder "${it.name}" – add it to "categories" in catalogue.json and to CATEGORIES in index.html to show it.`);
       }
       if (exclude.includes(r)) continue;
@@ -95,7 +101,7 @@ const q = JSON.stringify;
 let out = `/*
   ARCHIVE CATALOGUE  –  GENERATED FILE, DO NOT EDIT BY HAND
 
-  Rebuilt from the folders by tools/build-data.mjs (a GitHub Action does this on every push).
+  Rebuilt from the folders by tools/build-data.mjs and checked on every pull request.
   To change a card title, a subject label or to force a download-only file, edit catalogue.json.
 
   Fields
@@ -126,7 +132,54 @@ docs.forEach((d, i) => {
   out += `  {\n${lines.map(l => '    ' + l).join(',\n')}\n  }${i < docs.length - 1 ? ',' : ''}\n`;
 });
 out += '];\n';
-fs.writeFileSync(path.join(ROOT, 'data.js'), out);
+const dataPath = path.join(ROOT, 'data.js');
+if (checkOnly) {
+  const validationErrors = [];
+  const currentData = fs.existsSync(dataPath)
+    ? fs.readFileSync(dataPath, 'utf8').replace(/\r\n/g, '\n')
+    : null;
+  if (currentData !== out) {
+    validationErrors.push('data.js is out of date. Run "node tools/build-data.mjs" and commit the regenerated file.');
+  } else {
+    console.log('data.js is up to date.');
+  }
+
+  if (guessed.length) {
+    const folders = [...new Set(guessed.map(p => path.posix.dirname(p)))];
+    validationErrors.push(`Add subject labels for these folders under "subjects" in catalogue.json:\n  ${folders.join('\n  ')}`);
+  }
+  if (unknownCategories.length) {
+    validationErrors.push(`Add these collection folders to "categories" in catalogue.json and CATEGORIES in index.html:\n  ${unknownCategories.join('\n  ')}`);
+  }
+
+  const indexPath = path.join(ROOT, 'index.html');
+  if (!fs.existsSync(indexPath)) {
+    validationErrors.push('index.html is missing; cannot verify collection categories.');
+  } else {
+    const index = fs.readFileSync(indexPath, 'utf8');
+    const block = index.match(/const CATEGORIES\s*=\s*\[([\s\S]*?)\n\s*\];/);
+    if (!block) {
+      validationErrors.push('Could not find the CATEGORIES list in index.html.');
+    } else {
+      const pageCategories = [...block[1].matchAll(/\bid\s*:\s*["']([^"']+)["']/g)].map(match => match[1]);
+      const missingFromPage = categories.filter(category => !pageCategories.includes(category));
+      const missingFromConfig = pageCategories.filter(category => !categories.includes(category));
+      if (missingFromPage.length || missingFromConfig.length) {
+        validationErrors.push([
+          missingFromPage.length && `Add to index.html CATEGORIES: ${missingFromPage.join(', ')}`,
+          missingFromConfig.length && `Add to catalogue.json categories: ${missingFromConfig.join(', ')}`
+        ].filter(Boolean).join('\n'));
+      }
+    }
+  }
+
+  if (validationErrors.length) {
+    console.error(`\nCatalogue check failed:\n- ${validationErrors.join('\n- ')}`);
+    process.exitCode = 1;
+  }
+} else {
+  fs.writeFileSync(dataPath, out);
+}
 
 // ---------- report ----------
 console.log(`data.js: ${docs.length} documents`);

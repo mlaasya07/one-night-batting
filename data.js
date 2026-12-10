@@ -1,7 +1,7 @@
 /*
   ARCHIVE CATALOGUE  –  GENERATED FILE, DO NOT EDIT BY HAND
 
-  Rebuilt from the folders by tools/build-data.mjs (a GitHub Action does this on every push).
+  Rebuilt from the folders by tools/build-data.mjs and checked on every pull request.
   To change a card title, a subject label or to force a download-only file, edit catalogue.json.
 
   Fields
@@ -270,6 +270,25 @@ window.ARCHIVE_DOCUMENTS = [
     size: 803901
   },
 
+  // ── CSE · Blockchain Technology (BCT) ───────────────────────────
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-blockchain-units-iii-to-v-notes-with-diagrams-docx",
+    name: "Blockchain Units III to V Notes with Diagrams",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
+    size: 64945
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-blockchain-technology-textbook-pdf",
+    name: "Blockchain Technology Textbook",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/blockchain-technology(TextBook).pdf",
+    size: 12985316,
+    githubOnly: true
+  },
+
   // ── CSE · Cryptography & Network Security (CNS) ─────────────────
   {
     id: "cse-4thyrsem1-cns-3-cns-unit-3-r20-1-pdf",
@@ -416,11 +435,11 @@ window.ARCHIVE_DOCUMENTS = [
     size: 4493333
   },
 
-  // ── CSE · Compiler Design ───────────────────────────────────────
+  // ── CSE · Compiler Design (CD) ──────────────────────────────────
   {
     id: "cse-4thyrsem1-compilerdesign-cd-qb-mid-2-pdf",
     name: "CD QB mid 2",
-    subject: "Compiler Design",
+    subject: "Compiler Design (CD)",
     category: "CSE",
     path: "CSE/4thyrSem1/CompilerDesign/CD QB mid-2.pdf",
     size: 148313
@@ -428,7 +447,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "cse-4thyrsem1-compilerdesign-cd-question-bank-mid-1-pdf",
     name: "CD QUESTION BANK MID 1",
-    subject: "Compiler Design",
+    subject: "Compiler Design (CD)",
     category: "CSE",
     path: "CSE/4thyrSem1/CompilerDesign/CD-QUESTION BANK-MID-1.pdf",
     size: 133025
@@ -436,7 +455,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "cse-4thyrsem1-compilerdesign-unit-2-parsers-pdf",
     name: "Compiler Design-UNIT 2 Parsers",
-    subject: "Compiler Design",
+    subject: "Compiler Design (CD)",
     category: "CSE",
     path: "CSE/4thyrSem1/CompilerDesign/UNIT-2 Parsers.pdf",
     size: 637582
@@ -444,7 +463,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "cse-4thyrsem1-compilerdesign-unit-3-sdd-part-2-pdf",
     name: "Compiler Design-UNIT 3 SDD Part 2",
-    subject: "Compiler Design",
+    subject: "Compiler Design (CD)",
     category: "CSE",
     path: "CSE/4thyrSem1/CompilerDesign/UNIT-3 SDD Part 2.pdf",
     size: 567494
@@ -452,7 +471,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "cse-4thyrsem1-compilerdesign-unit-3-sdd-pdf",
     name: "Compiler Design-UNIT 3 SDD",
-    subject: "Compiler Design",
+    subject: "Compiler Design (CD)",
     category: "CSE",
     path: "CSE/4thyrSem1/CompilerDesign/UNIT-3 SDD.pdf",
     size: 359049
@@ -460,7 +479,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "cse-4thyrsem1-compilerdesign-unit-4-5-partial-pdf",
     name: "Compiler Design-UNIT 4,5(partial)",
-    subject: "Compiler Design",
+    subject: "Compiler Design (CD)",
     category: "CSE",
     path: "CSE/4thyrSem1/CompilerDesign/UNIT-4,5(partial).pdf",
     size: 888552
@@ -2054,6 +2073,14 @@ window.ARCHIVE_DOCUMENTS = [
     size: 2712588
   },
   {
+    id: "ds-4thyrsem1-cloud-computing-cloud-computing-notes-units-3b-to-5b-docx",
+    name: "Cloud Computing Notes Units 3B to 5B",
+    subject: "Cloud Computing",
+    category: "DS",
+    path: "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Notes_Units_3B_to_5B.docx",
+    size: 2407303
+  },
+  {
     id: "ds-4thyrsem1-cloud-computing-cloud-computing-part-b-all-60-docx",
     name: "Cloud Computing Part B All 60",
     subject: "Cloud Computing",
@@ -2150,6 +2177,14 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/4thyrSem1/Data_Mining/NeuralNetworks .pdf",
     size: 157731
+  },
+  {
+    id: "ds-4thyrsem1-data-mining-pj-guide-dm-mid-2-docx",
+    name: "Data Mining Project Guide - Mid 2",
+    subject: "Data Mining (DM)",
+    category: "DS",
+    path: "DS/4thyrSem1/Data_Mining/PJ_Guide_DM_Mid-2.docx",
+    size: 305449
   },
   {
     id: "ds-4thyrsem1-data-mining-rule-based-classification-pdf",
@@ -2528,6 +2563,25 @@ window.ARCHIVE_DOCUMENTS = [
     size: 953127
   },
 
+  // ── DS · Blockchain Technology (BCT) ────────────────────────────
+  {
+    id: "ds-4thyrsem2-blockchaintechnology-blockchain-units-iii-to-v-notes-with-diagrams-docx",
+    name: "Blockchain Units III to V Notes with Diagrams",
+    subject: "Blockchain Technology (BCT)",
+    category: "DS",
+    path: "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
+    size: 64945
+  },
+  {
+    id: "ds-4thyrsem2-blockchaintechnology-blockchain-technology-textbook-pdf",
+    name: "Blockchain Technology Textbook",
+    subject: "Blockchain Technology (BCT)",
+    category: "DS",
+    path: "DS/4thyrSem2/BlockChainTechnology/blockchain-technology(TextBook).pdf",
+    size: 12985316,
+    githubOnly: true
+  },
+
   // ── Lab_Codes · Big Data Analysis (BDA) ─────────────────────────
   {
     id: "lab-codes-bda-lab-pdf",
@@ -2854,6 +2908,40 @@ window.ARCHIVE_DOCUMENTS = [
     size: 434940
   },
 
+  // ── ZtoA files · Final Year Project ─────────────────────────────
+  {
+    id: "ztoa-files-final-year-project-2023-2027-major-project-stage-1-review-2-student-guidelines-1-pdf",
+    name: "Major Project Stage 1 - Review 2 Student Guidelines",
+    subject: "Final Year Project",
+    category: "ZtoA files",
+    path: "ZtoA files/Final_Year_Project/2023-2027/Major Project Stage 1 – Review 2 Student Guidelines (1).pdf",
+    size: 366162
+  },
+  {
+    id: "ztoa-files-final-year-project-2023-2027-project-stage-2-tentative-schedule-pdf",
+    name: "Project Stage 2 Tentative Schedule",
+    subject: "Final Year Project",
+    category: "ZtoA files",
+    path: "ZtoA files/Final_Year_Project/2023-2027/Project Stage 2 Tentative Schedule.pdf",
+    size: 293402
+  },
+  {
+    id: "ztoa-files-final-year-project-2023-2027-project-stage1-sample-format-docx",
+    name: "Project Stage 1 Sample Format",
+    subject: "Final Year Project",
+    category: "ZtoA files",
+    path: "ZtoA files/Final_Year_Project/2023-2027/Project Stage1 Sample Format.docx",
+    size: 187949
+  },
+  {
+    id: "ztoa-files-final-year-project-2023-2027-stage-1-viva-schedule-pdf",
+    name: "Stage 1 Viva Schedule",
+    subject: "Final Year Project",
+    category: "ZtoA files",
+    path: "ZtoA files/Final_Year_Project/2023-2027/Stage 1 Viva Schedule.pdf",
+    size: 382889
+  },
+
   // ── ZtoA files · R22 Syllabus ───────────────────────────────────
   {
     id: "ztoa-files-r22-syllabus-1st-year-b-tech-csam-docx",
@@ -2966,7 +3054,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "placement-cell-numpy1-lecturenotes-pdf",
     name: "Numpy1 Lecture Notes",
-    subject: "Placement Cell (2026)",
+    subject: "Placement Cell 2026",
     category: "Placement_Cell",
     path: "Placement_Cell/Numpy1_LectureNotes.pdf",
     size: 398095
@@ -2974,7 +3062,7 @@ window.ARCHIVE_DOCUMENTS = [
   {
     id: "placement-cell-numpy2-lecturenotes-pdf",
     name: "Numpy2 Lecture Notes",
-    subject: "Placement Cell (2026)",
+    subject: "Placement Cell 2026",
     category: "Placement_Cell",
     path: "Placement_Cell/Numpy2_LectureNotes.pdf",
     size: 499915

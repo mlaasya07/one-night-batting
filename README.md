@@ -15,7 +15,12 @@ An academic archive: lecture notes, question banks, previous papers and lab code
    This regenerates `data.js`. **Do not edit `data.js` by hand.** It is rebuilt from the folders every time.
 3. Commit the new file **and** the updated `data.js`, then open a Pull Request (see below).
 
-If you forget step 2, a GitHub Action rebuilds the catalogue after the merge and opens an "Update catalogue" pull request for the owner to merge.
+The **Catalogue check** GitHub Action runs on each Pull Request and checks that `data.js` is up to date, every collection has a subject label, and the collection categories match between `catalogue.json` and `index.html`. If it fails, the check lists what to fix and a follow-up workflow comments with instructions and mentions the author, including on fork Pull Requests. That notification workflow only reads PR metadata and does not check out or run PR code.
+
+Run the check locally without changing files:
+```
+node checkpoint.js
+```
 
 ### Titles, subjects and big files
 

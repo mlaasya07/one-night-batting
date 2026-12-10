@@ -1,0 +1,73 @@
+name: Catalogue check notification
+
+on:
+  workflow_run:
+    workflows: ["Catalogue check"]
+    types: [completed]
+
+permissions:
+  actions: read
+  issues: write
+  pull-requests: read
+
+jobs:
+  notify:
+    if: >-
+      github.event.workflow_run.conclusion == 'failure' &&
+      github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify pull request authors
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run = context.payload.workflow_run;
+            const { owner, repo } = context.repo;
+            const { data: pullRequests } =
+              await github.rest.repos.listPullRequestsAssociatedWithCommit({
+                owner,
+                repo,
+                commit_sha: run.head_sha
+              });
+            const affected = pullRequests.filter(pr => pr.state === 'open' && pr.base.ref === 'main');
+            const marker = '<!-- catalogue-check -->';
+
+            for (const pr of affected) {
+              const body = [
+                marker,
+                `@${pr.user.login} @mlaasya07 the catalogue check failed for this pull request.`,
+                '',
+                'Please run `node tools/build-data.mjs` from the repository root and commit the regenerated `data.js`. If you added a new subject folder, add its label under `subjects` in `catalogue.json`; add an `entries` override only when you need a custom title or file setting.',
+                '',
+                `Review the [failed workflow run](${run.html_url}) for details.`
+              ].join('\n');
+              const comments = await github.paginate(github.rest.issues.listComments, {
+                owner,
+                repo,
+                issue_number: pr.number,
+                per_page: 100
+              });
+              const previous = comments.find(comment =>
+                comment.user.type === 'Bot' && comment.body.includes(marker)
+              );
+
+              if (previous) {
+                await github.rest.issues.updateComment({
+                  owner,
+                  repo,
+                  comment_id: previous.id,
+                  body
+                });
+              } else {
+                await github.rest.issues.createComment({
+                  owner,
+                  repo,
+                  issue_number: pr.number,
+                  body
+                });
+              }
+            }
+
+            if (!affected.length) {
+              core.info(`No open pull request found for failed commit ${run.head_sha}.`);
+            }
