@@ -2046,7 +2046,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Cloud Computing",
     category: "DS",
     path: "DS/4thyrSem1/Cloud_Computing/CC_simple_Revision notes.pdf",
-    size: 292312
+    size: 292098
   },
   {
     id: "ds-4thyrsem1-cloud-computing-cloud-computing-paradigms-pdf",
