@@ -112,7 +112,7 @@ const docs = files.map(rel => {
   while (usedIds.has(id)) id = `${slug(rel)}-${n++}`;
   usedIds.add(id);
   const lower = rel.toLowerCase();
-  const githubOnly = ov.githubOnly ?? (st.size > limitBytes || force.some(f => lower.includes(f)));
+  const githubOnly = ov.githubOnly ?? (size > limitBytes || force.some(f => lower.includes(f)));
   const d = { id, name: ov.name ?? humanize(base), subject, category: rel.split('/')[0], path: rel, size };
   if (githubOnly) d.githubOnly = true;
   if (ov.group) d.group = ov.group;
@@ -165,7 +165,19 @@ if (checkOnly) {
     ? fs.readFileSync(dataPath, 'utf8').replace(/\r\n/g, '\n')
     : null;
   if (currentData !== out) {
-    validationErrors.push('data.js is out of date. Run "node tools/build-data.mjs" and commit the regenerated file.');
+    const currentLines = currentData === null ? [] : currentData.split('\n');
+    const generatedLines = out.split('\n');
+    let firstMismatch = generatedLines.findIndex((line, index) => line !== currentLines[index]);
+    if (firstMismatch < 0 && currentLines.length !== generatedLines.length) {
+      firstMismatch = Math.min(currentLines.length, generatedLines.length);
+    }
+    const lineNumber = firstMismatch + 1;
+    validationErrors.push(
+      `data.js is out of date. Run "node tools/build-data.mjs" and commit the regenerated file.` +
+      (firstMismatch >= 0
+        ? ` First mismatch at line ${lineNumber}: committed ${JSON.stringify(currentLines[firstMismatch] ?? '<end of file>')}; generated ${JSON.stringify(generatedLines[firstMismatch] ?? '<end of file>')}.`
+        : '')
+    );
   } else {
     console.log('data.js is up to date.');
   }
