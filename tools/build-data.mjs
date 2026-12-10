@@ -30,6 +30,7 @@ const ROOT = requestedRoot
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue.json'), 'utf8'));
 
 const INCLUDE = new Set(['pdf','ppt','pptx','doc','docx','txt','md','jpg','jpeg','png','gif','webp','svg','zip']);
+const TEXT_EXTENSIONS = new Set(['txt', 'md', 'html']);
 const SKIP_FILES = new Set(['first.txt', 'first.md']);
 const SKIP_DIRS = new Set(['node_modules']);
 const exclude = (cfg.exclude || []).map(p => p.replace(/\/+$/, ''));
@@ -42,8 +43,9 @@ const folderSubjects = cfg.subjects || {};
 // ---------- walk ----------
 const files = [];
 const unknownCategories = [];
+const compareText = (a, b) => a < b ? -1 : a > b ? 1 : 0;
 (function walk(dir, rel) {
-  const items = fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name));
+  const items = fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => compareText(a.name, b.name));
   for (const it of items) {
     if (it.name.startsWith('.')) continue;
     const r = rel ? `${rel}/${it.name}` : it.name;
@@ -68,7 +70,27 @@ const unknownCategories = [];
 // ---------- helpers ----------
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const humanize = s => s.replace(/\.[^.]+$/, '').replace(/_/g, ' ').replace(/\s*\(\d+\)$/, '').replace(/\s+/g, ' ').trim();
-const natural = (a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
+const natural = (a, b) => {
+  const left = a.match(/\d+|\D+/g) || [];
+  const right = b.match(/\d+|\D+/g) || [];
+  const length = Math.min(left.length, right.length);
+  for (let i = 0; i < length; i++) {
+    const leftPart = left[i];
+    const rightPart = right[i];
+    const leftIsNumber = /^\d+$/.test(leftPart);
+    const rightIsNumber = /^\d+$/.test(rightPart);
+    let order;
+    if (leftIsNumber && rightIsNumber) {
+      const leftNumber = leftPart.replace(/^0+(?=\d)/, '');
+      const rightNumber = rightPart.replace(/^0+(?=\d)/, '');
+      order = leftNumber.length - rightNumber.length || compareText(leftNumber, rightNumber);
+    } else {
+      order = compareText(leftPart.toLowerCase(), rightPart.toLowerCase());
+    }
+    if (order) return order;
+  }
+  return left.length - right.length || compareText(a, b);
+};
 const mb = n => (n / 1024 / 1024).toFixed(1) + ' MB';
 
 // ---------- build entries ----------
@@ -77,6 +99,10 @@ const guessed = [];
 const docs = files.map(rel => {
   const full = path.join(ROOT, rel);
   const st = fs.statSync(full);
+  const ext = path.extname(rel).slice(1).toLowerCase();
+  const size = TEXT_EXTENSIONS.has(ext)
+    ? Buffer.byteLength(fs.readFileSync(full, 'utf8').replace(/\r\n/g, '\n'))
+    : st.size;
   const ov = entries[rel] || {};
   const dir = path.posix.dirname(rel);
   const base = path.posix.basename(rel);
@@ -87,7 +113,7 @@ const docs = files.map(rel => {
   usedIds.add(id);
   const lower = rel.toLowerCase();
   const githubOnly = ov.githubOnly ?? (st.size > limitBytes || force.some(f => lower.includes(f)));
-  const d = { id, name: ov.name ?? humanize(base), subject, category: rel.split('/')[0], path: rel, size: st.size };
+  const d = { id, name: ov.name ?? humanize(base), subject, category: rel.split('/')[0], path: rel, size };
   if (githubOnly) d.githubOnly = true;
   if (ov.group) d.group = ov.group;
   return d;

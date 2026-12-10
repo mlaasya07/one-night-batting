@@ -246,14 +246,6 @@ window.ARCHIVE_DOCUMENTS = [
     size: 1163751
   },
   {
-    id: "cse-3rdyrsem2-nlp-unit-v-language-modeling-pdf",
-    name: "NLP-UNIT V Language Modeling",
-    subject: "Natural Language Processing (NLP)",
-    category: "CSE",
-    path: "CSE/3rdyrSem2/NLP/UNIT V Language Modeling.pdf",
-    size: 1030826
-  },
-  {
     id: "cse-3rdyrsem2-nlp-unit1-tokens-lexemes-morphemes-typology-nlp-pdf",
     name: "UNIT 1 Tokens Lexemes Morphemes Typology NLP",
     subject: "Natural Language Processing (NLP)",
@@ -269,16 +261,16 @@ window.ARCHIVE_DOCUMENTS = [
     path: "CSE/3rdyrSem2/NLP/Unit3.pdf",
     size: 803901
   },
+  {
+    id: "cse-3rdyrsem2-nlp-unit-v-language-modeling-pdf",
+    name: "NLP-UNIT V Language Modeling",
+    subject: "Natural Language Processing (NLP)",
+    category: "CSE",
+    path: "CSE/3rdyrSem2/NLP/UNIT V Language Modeling.pdf",
+    size: 1030826
+  },
 
   // ── CSE · Blockchain Technology (BCT) ───────────────────────────
-  {
-    id: "cse-4thyrsem1-blockchaintechnology-blockchain-units-iii-to-v-notes-with-diagrams-docx",
-    name: "Blockchain Units III to V Notes with Diagrams",
-    subject: "Blockchain Technology (BCT)",
-    category: "CSE",
-    path: "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
-    size: 64945
-  },
   {
     id: "cse-4thyrsem1-blockchaintechnology-blockchain-technology-textbook-pdf",
     name: "Blockchain Technology Textbook",
@@ -287,6 +279,14 @@ window.ARCHIVE_DOCUMENTS = [
     path: "CSE/4thyrSem1/BlockChainTechnology/blockchain-technology(TextBook).pdf",
     size: 12985316,
     githubOnly: true
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-blockchain-units-iii-to-v-notes-with-diagrams-docx",
+    name: "Blockchain Units III to V Notes with Diagrams",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
+    size: 64945
   },
 
   // ── CSE · Cryptography & Network Security (CNS) ─────────────────
@@ -315,20 +315,20 @@ window.ARCHIVE_DOCUMENTS = [
     size: 64384
   },
   {
-    id: "cse-4thyrsem1-cns-cns-unit-1-2-pdf",
-    name: "CNS UNIT 1 2",
-    subject: "Cryptography & Network Security (CNS)",
-    category: "CSE",
-    path: "CSE/4thyrSem1/CNS/CNS UNIT-1_2.pdf",
-    size: 960246
-  },
-  {
     id: "cse-4thyrsem1-cns-cns-unit-1-pdf",
     name: "CNS UNIT 1",
     subject: "Cryptography & Network Security (CNS)",
     category: "CSE",
     path: "CSE/4thyrSem1/CNS/CNS UNIT-1.pdf",
     size: 1861043
+  },
+  {
+    id: "cse-4thyrsem1-cns-cns-unit-1-2-pdf",
+    name: "CNS UNIT 1 2",
+    subject: "Cryptography & Network Security (CNS)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/CNS/CNS UNIT-1_2.pdf",
+    size: 960246
   },
   {
     id: "cse-4thyrsem1-cns-cns-long-qns-pdf-1-pdf",
@@ -551,6 +551,14 @@ window.ARCHIVE_DOCUMENTS = [
     size: 187699
   },
   {
+    id: "cse-4thyrsem1-dm-unit-4-clusteranalysis-short-notes-pdf",
+    name: "Data Mining-Unit 4 Cluster Analysis Short notes",
+    subject: "Data Mining (DM)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/DM/Unit 4 ClusterAnalysis  Short notes.pdf",
+    size: 283971
+  },
+  {
     id: "cse-4thyrsem1-dm-unit-1-data-mining-lec-1-pptx",
     name: "Unit 1 Data Mining Lec 1",
     subject: "Data Mining (DM)",
@@ -621,14 +629,6 @@ window.ARCHIVE_DOCUMENTS = [
     category: "CSE",
     path: "CSE/4thyrSem1/DM/Unit -4 Data Mining textbook notes.pptx",
     size: 2394442
-  },
-  {
-    id: "cse-4thyrsem1-dm-unit-4-clusteranalysis-short-notes-pdf",
-    name: "Data Mining-Unit 4 Cluster Analysis Short notes",
-    subject: "Data Mining (DM)",
-    category: "CSE",
-    path: "CSE/4thyrSem1/DM/Unit 4 ClusterAnalysis  Short notes.pdf",
-    size: 283971
   },
   {
     id: "cse-4thyrsem1-dm-unit-3-basics-pptx",
@@ -758,6 +758,14 @@ window.ARCHIVE_DOCUMENTS = [
     size: 8968371
   },
   {
+    id: "ds-2ndyrsem1-data-structures-in-c-ds-unit-1-pdf",
+    name: "DS Unit 1",
+    subject: "Data Structures in C",
+    category: "DS",
+    path: "DS/2ndyrSem1/Data_Structures_in_C/DS_Unit-1.pdf",
+    size: 382525
+  },
+  {
     id: "ds-2ndyrsem1-data-structures-in-c-ds-unit-1-handwritten-pdf",
     name: "DS Unit 1 Hand Written",
     subject: "Data Structures in C",
@@ -765,14 +773,6 @@ window.ARCHIVE_DOCUMENTS = [
     path: "DS/2ndyrSem1/Data_Structures_in_C/DS_Unit_1 HandWritten.pdf",
     size: 13420526,
     githubOnly: true
-  },
-  {
-    id: "ds-2ndyrsem1-data-structures-in-c-ds-unit-1-pdf",
-    name: "DS Unit 1",
-    subject: "Data Structures in C",
-    category: "DS",
-    path: "DS/2ndyrSem1/Data_Structures_in_C/DS_Unit-1.pdf",
-    size: 382525
   },
   {
     id: "ds-2ndyrsem1-data-structures-in-c-graphs-pdf",
@@ -842,14 +842,6 @@ window.ARCHIVE_DOCUMENTS = [
     githubOnly: true
   },
   {
-    id: "ds-2ndyrsem1-digital-electronics-unit-4-dld-plds-pdf",
-    name: "UNIT 4 DLD PLDs",
-    subject: "Digital Electronics",
-    category: "DS",
-    path: "DS/2ndyrSem1/Digital_Electronics/UNIT - 4_DLD_PLDs.pdf",
-    size: 837074
-  },
-  {
     id: "ds-2ndyrsem1-digital-electronics-unit-4-pdf",
     name: "Digital Electronics-Unit 4",
     subject: "Digital Electronics",
@@ -864,6 +856,14 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/2ndyrSem1/Digital_Electronics/unit 5.pdf",
     size: 609360
+  },
+  {
+    id: "ds-2ndyrsem1-digital-electronics-unit-4-dld-plds-pdf",
+    name: "UNIT 4 DLD PLDs",
+    subject: "Digital Electronics",
+    category: "DS",
+    path: "DS/2ndyrSem1/Digital_Electronics/UNIT - 4_DLD_PLDs.pdf",
+    size: 837074
   },
 
   // ── DS · Java ───────────────────────────────────────────────────
@@ -968,6 +968,14 @@ window.ARCHIVE_DOCUMENTS = [
     size: 173958
   },
   {
+    id: "ds-2ndyrsem2-dbms-unit3-1-pdf",
+    name: "DBMS-Unit 3-1",
+    subject: "Database Management Systems (DBMS)",
+    category: "DS",
+    path: "DS/2ndyrSem2/DBMS/Unit3-1.pdf",
+    size: 956546
+  },
+  {
     id: "ds-2ndyrsem2-dbms-unit-1-1-pdf",
     name: "DBMS-Unit 1-1",
     subject: "Database Management Systems (DBMS)",
@@ -1014,14 +1022,6 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/2ndyrSem2/DBMS/Unit-5.pdf",
     size: 1256127
-  },
-  {
-    id: "ds-2ndyrsem2-dbms-unit3-1-pdf",
-    name: "DBMS-Unit 3-1",
-    subject: "Database Management Systems (DBMS)",
-    category: "DS",
-    path: "DS/2ndyrSem2/DBMS/Unit3-1.pdf",
-    size: 956546
   },
 
   // ── DS · Discrete Mathematics ───────────────────────────────────
@@ -1109,20 +1109,20 @@ window.ARCHIVE_DOCUMENTS = [
     size: 2475019
   },
   {
-    id: "ds-2ndyrsem2-operating-system-os-unit-3-till-mid1-pdf",
-    name: "OS UNIT 3 till mid 1",
-    subject: "Operating Systems",
-    category: "DS",
-    path: "DS/2ndyrSem2/Operating_System/OS_UNIT_3_till_mid1.pdf",
-    size: 1203864
-  },
-  {
     id: "ds-2ndyrsem2-operating-system-os-unit-3-pdf",
     name: "OS UNIT 3",
     subject: "Operating Systems",
     category: "DS",
     path: "DS/2ndyrSem2/Operating_System/OS_UNIT_3.pdf",
     size: 1755017
+  },
+  {
+    id: "ds-2ndyrsem2-operating-system-os-unit-3-till-mid1-pdf",
+    name: "OS UNIT 3 till mid 1",
+    subject: "Operating Systems",
+    category: "DS",
+    path: "DS/2ndyrSem2/Operating_System/OS_UNIT_3_till_mid1.pdf",
+    size: 1203864
   },
   {
     id: "ds-2ndyrsem2-operating-system-os-unit-4-pdf",
@@ -1200,14 +1200,6 @@ window.ARCHIVE_DOCUMENTS = [
     size: 2924204
   },
   {
-    id: "ds-2ndyrsem2-software-engineering-se-unit-4-software-testing-strategies-and-methods-pdf",
-    name: "SE Unit 4 software testing strategies and methods",
-    subject: "Software Engineering",
-    category: "DS",
-    path: "DS/2ndyrSem2/Software_Engineering/SE_Unit-4_software-testing-strategies-and-methods.pdf",
-    size: 432663
-  },
-  {
     id: "ds-2ndyrsem2-software-engineering-se-unit-5-software-quality-management-pdf",
     name: "SE Unit 5 software quality management",
     subject: "Software Engineering",
@@ -1216,12 +1208,12 @@ window.ARCHIVE_DOCUMENTS = [
     size: 529066
   },
   {
-    id: "ds-2ndyrsem2-software-engineering-unit-1-ppt-pdf",
-    name: "Software Engineering-Unit 1 PPT",
+    id: "ds-2ndyrsem2-software-engineering-se-unit-4-software-testing-strategies-and-methods-pdf",
+    name: "SE Unit 4 software testing strategies and methods",
     subject: "Software Engineering",
     category: "DS",
-    path: "DS/2ndyrSem2/Software_Engineering/unit-1_ppt.pdf",
-    size: 2644998
+    path: "DS/2ndyrSem2/Software_Engineering/SE_Unit-4_software-testing-strategies-and-methods.pdf",
+    size: 432663
   },
   {
     id: "ds-2ndyrsem2-software-engineering-unit-1-pdf",
@@ -1233,13 +1225,12 @@ window.ARCHIVE_DOCUMENTS = [
     githubOnly: true
   },
   {
-    id: "ds-2ndyrsem2-software-engineering-unit-2-ppt-pdf",
-    name: "Software Engineering-Unit 2 PPT",
+    id: "ds-2ndyrsem2-software-engineering-unit-1-ppt-pdf",
+    name: "Software Engineering-Unit 1 PPT",
     subject: "Software Engineering",
     category: "DS",
-    path: "DS/2ndyrSem2/Software_Engineering/unit-2_ppt.pdf",
-    size: 24931918,
-    githubOnly: true
+    path: "DS/2ndyrSem2/Software_Engineering/unit-1_ppt.pdf",
+    size: 2644998
   },
   {
     id: "ds-2ndyrsem2-software-engineering-unit-2-pdf",
@@ -1248,6 +1239,15 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/2ndyrSem2/Software_Engineering/unit-2.pdf",
     size: 792733
+  },
+  {
+    id: "ds-2ndyrsem2-software-engineering-unit-2-ppt-pdf",
+    name: "Software Engineering-Unit 2 PPT",
+    subject: "Software Engineering",
+    category: "DS",
+    path: "DS/2ndyrSem2/Software_Engineering/unit-2_ppt.pdf",
+    size: 24931918,
+    githubOnly: true
   },
   {
     id: "ds-2ndyrsem2-software-engineering-unit-3-2-pdf",
@@ -1646,14 +1646,6 @@ window.ARCHIVE_DOCUMENTS = [
 
   // ── DS · Automata Theory & Compiler Design (ATCD) ───────────────
   {
-    id: "ds-3rdyrsem2-atcd-lecture-14-atcd-pdf",
-    name: "Lecture 14 ATCD",
-    subject: "Automata Theory & Compiler Design (ATCD)",
-    category: "DS",
-    path: "DS/3rdyrSem2/ATCD/Lecture-14_ATCD.pdf",
-    size: 621520
-  },
-  {
     id: "ds-3rdyrsem2-atcd-lecture1-introtoautomatatheory-pdf",
     name: "ATCD-Lecture 1 Intro To Automata Theory",
     subject: "Automata Theory & Compiler Design (ATCD)",
@@ -1748,6 +1740,14 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/3rdyrSem2/ATCD/Lecture12.pdf",
     size: 3609477
+  },
+  {
+    id: "ds-3rdyrsem2-atcd-lecture-14-atcd-pdf",
+    name: "Lecture 14 ATCD",
+    subject: "Automata Theory & Compiler Design (ATCD)",
+    category: "DS",
+    path: "DS/3rdyrSem2/ATCD/Lecture-14_ATCD.pdf",
+    size: 621520
   },
   {
     id: "ds-3rdyrsem2-atcd-links-txt",
@@ -1850,6 +1850,22 @@ window.ARCHIVE_DOCUMENTS = [
     size: 9045295
   },
   {
+    id: "ds-3rdyrsem2-cns-cns-unit21-symmetricciphers-1-pdf",
+    name: "CNS UNIT 21 Symmetric Ciphers",
+    subject: "Cryptography & Network Security (CNS)",
+    category: "DS",
+    path: "DS/3rdyrSem2/CNS/CNS-UNIT21-SymmetricCiphers (1).pdf",
+    size: 1787960
+  },
+  {
+    id: "ds-3rdyrsem2-cns-cns-unit22-pdf",
+    name: "CNS UNIT 22",
+    subject: "Cryptography & Network Security (CNS)",
+    category: "DS",
+    path: "DS/3rdyrSem2/CNS/CNS-UNIT22.pdf",
+    size: 4018050
+  },
+  {
     id: "ds-3rdyrsem2-cns-cns-unit-11-pdf",
     name: "CNS UNIT 11",
     subject: "Cryptography & Network Security (CNS)",
@@ -1896,22 +1912,6 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/3rdyrSem2/CNS/CNS_UNIT-52.pdf",
     size: 255560
-  },
-  {
-    id: "ds-3rdyrsem2-cns-cns-unit21-symmetricciphers-1-pdf",
-    name: "CNS UNIT 21 Symmetric Ciphers",
-    subject: "Cryptography & Network Security (CNS)",
-    category: "DS",
-    path: "DS/3rdyrSem2/CNS/CNS-UNIT21-SymmetricCiphers (1).pdf",
-    size: 1787960
-  },
-  {
-    id: "ds-3rdyrsem2-cns-cns-unit22-pdf",
-    name: "CNS UNIT 22",
-    subject: "Cryptography & Network Security (CNS)",
-    category: "DS",
-    path: "DS/3rdyrSem2/CNS/CNS-UNIT22.pdf",
-    size: 4018050
   },
   {
     id: "ds-3rdyrsem2-cns-cryptography-and-network-security-principles-and-practice-6th-edition-william-stallings-pdf",
@@ -2057,6 +2057,22 @@ window.ARCHIVE_DOCUMENTS = [
     size: 3041591
   },
   {
+    id: "ds-4thyrsem1-cloud-computing-cloud-computing-unit-1-pdf",
+    name: "Cloud computing UNit 1",
+    subject: "Cloud Computing",
+    category: "DS",
+    path: "DS/4thyrSem1/Cloud_Computing/cloud-computing_UNit-1.pdf",
+    size: 2216056
+  },
+  {
+    id: "ds-4thyrsem1-cloud-computing-cloud-pdf",
+    name: "Cloud Computing-Cloud",
+    subject: "Cloud Computing",
+    category: "DS",
+    path: "DS/4thyrSem1/Cloud_Computing/cloud.pdf",
+    size: 807816
+  },
+  {
     id: "ds-4thyrsem1-cloud-computing-cloud-computing-complete-notes-1-docx",
     name: "Cloud Computing Complete Notes (copy)",
     subject: "Cloud Computing",
@@ -2087,22 +2103,6 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Part_B_All_60.docx",
     size: 2132159
-  },
-  {
-    id: "ds-4thyrsem1-cloud-computing-cloud-computing-unit-1-pdf",
-    name: "Cloud computing UNit 1",
-    subject: "Cloud Computing",
-    category: "DS",
-    path: "DS/4thyrSem1/Cloud_Computing/cloud-computing_UNit-1.pdf",
-    size: 2216056
-  },
-  {
-    id: "ds-4thyrsem1-cloud-computing-cloud-pdf",
-    name: "Cloud Computing-Cloud",
-    subject: "Cloud Computing",
-    category: "DS",
-    path: "DS/4thyrSem1/Cloud_Computing/cloud.pdf",
-    size: 807816
   },
   {
     id: "ds-4thyrsem1-cloud-computing-soa-as-technology-drivers-for-cloud-computing-pdf",
@@ -2195,6 +2195,14 @@ window.ARCHIVE_DOCUMENTS = [
     size: 187699
   },
   {
+    id: "ds-4thyrsem1-data-mining-unit-4-clusteranalysis-short-notes-pdf",
+    name: "Data Mining-Unit 4 Cluster Analysis Short notes",
+    subject: "Data Mining (DM)",
+    category: "DS",
+    path: "DS/4thyrSem1/Data_Mining/Unit 4 ClusterAnalysis  Short notes.pdf",
+    size: 283971
+  },
+  {
     id: "ds-4thyrsem1-data-mining-unit-1-data-mining-lec-1-pptx",
     name: "Unit 1 Data Mining Lec 1",
     subject: "Data Mining (DM)",
@@ -2267,14 +2275,6 @@ window.ARCHIVE_DOCUMENTS = [
     size: 2394442
   },
   {
-    id: "ds-4thyrsem1-data-mining-unit-4-clusteranalysis-short-notes-pdf",
-    name: "Data Mining-Unit 4 Cluster Analysis Short notes",
-    subject: "Data Mining (DM)",
-    category: "DS",
-    path: "DS/4thyrSem1/Data_Mining/Unit 4 ClusterAnalysis  Short notes.pdf",
-    size: 283971
-  },
-  {
     id: "ds-4thyrsem1-data-mining-unit-3-basics-pptx",
     name: "Data Mining-Unit 3 Basics",
     subject: "Data Mining (DM)",
@@ -2333,21 +2333,21 @@ window.ARCHIVE_DOCUMENTS = [
     size: 5420194
   },
   {
-    id: "ds-4thyrsem1-natural-language-processing-natural-language-processing-unit-1-2-ramesh-babu-sir-notes-pdf",
-    name: "Natural Language Processing-Ramesh Babu Sir Notes (Units 1 & 2)",
-    subject: "Natural Language Processing (NLP)",
-    category: "DS",
-    path: "DS/4thyrSem1/Natural_Language_Processing/Natural Language Processing_ UNIT 1&2 [ Ramesh Babu Sir Notes ].pdf",
-    size: 14516433,
-    githubOnly: true
-  },
-  {
     id: "ds-4thyrsem1-natural-language-processing-natural-language-processing-pdf",
     name: "Natural Language Processing",
     subject: "Natural Language Processing (NLP)",
     category: "DS",
     path: "DS/4thyrSem1/Natural_Language_Processing/Natural Language Processing.pdf",
     size: 14516245,
+    githubOnly: true
+  },
+  {
+    id: "ds-4thyrsem1-natural-language-processing-natural-language-processing-unit-1-2-ramesh-babu-sir-notes-pdf",
+    name: "Natural Language Processing-Ramesh Babu Sir Notes (Units 1 & 2)",
+    subject: "Natural Language Processing (NLP)",
+    category: "DS",
+    path: "DS/4thyrSem1/Natural_Language_Processing/Natural Language Processing_ UNIT 1&2 [ Ramesh Babu Sir Notes ].pdf",
+    size: 14516433,
     githubOnly: true
   },
   {
@@ -2449,46 +2449,6 @@ window.ARCHIVE_DOCUMENTS = [
     size: 91598
   },
   {
-    id: "ds-4thyrsem1-predictive-analysis-unit-1-pdf",
-    name: "PA-Unit 1",
-    subject: "Predictive Analysis (PA)",
-    category: "DS",
-    path: "DS/4thyrSem1/Predictive_Analysis/unit_1.pdf",
-    size: 1049691
-  },
-  {
-    id: "ds-4thyrsem1-predictive-analysis-unit-1-pptx",
-    name: "PA-Unit 1",
-    subject: "Predictive Analysis (PA)",
-    category: "DS",
-    path: "DS/4thyrSem1/Predictive_Analysis/unit_1.pptx",
-    size: 6377095
-  },
-  {
-    id: "ds-4thyrsem1-predictive-analysis-unit-3-midterm-2-pptx",
-    name: "PA-Unit 3 midterm 2",
-    subject: "Predictive Analysis (PA)",
-    category: "DS",
-    path: "DS/4thyrSem1/Predictive_Analysis/unit_3_midterm-2.pptx",
-    size: 9955395
-  },
-  {
-    id: "ds-4thyrsem1-predictive-analysis-unit-3-pptx",
-    name: "PA-Unit 3",
-    subject: "Predictive Analysis (PA)",
-    category: "DS",
-    path: "DS/4thyrSem1/Predictive_Analysis/unit_3.pptx",
-    size: 5444909
-  },
-  {
-    id: "ds-4thyrsem1-predictive-analysis-unit-3cnn-pdf",
-    name: "PA-Unit 3 CNN",
-    subject: "Predictive Analysis (PA)",
-    category: "DS",
-    path: "DS/4thyrSem1/Predictive_Analysis/unit_3CNN.pdf",
-    size: 916335
-  },
-  {
     id: "ds-4thyrsem1-predictive-analysis-unit-2-pptx",
     name: "PA-Unit 2",
     subject: "Predictive Analysis (PA)",
@@ -2511,6 +2471,46 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/4thyrSem1/Predictive_Analysis/unit-4.pdf",
     size: 8088049
+  },
+  {
+    id: "ds-4thyrsem1-predictive-analysis-unit-1-pdf",
+    name: "PA-Unit 1",
+    subject: "Predictive Analysis (PA)",
+    category: "DS",
+    path: "DS/4thyrSem1/Predictive_Analysis/unit_1.pdf",
+    size: 1049691
+  },
+  {
+    id: "ds-4thyrsem1-predictive-analysis-unit-1-pptx",
+    name: "PA-Unit 1",
+    subject: "Predictive Analysis (PA)",
+    category: "DS",
+    path: "DS/4thyrSem1/Predictive_Analysis/unit_1.pptx",
+    size: 6377095
+  },
+  {
+    id: "ds-4thyrsem1-predictive-analysis-unit-3-pptx",
+    name: "PA-Unit 3",
+    subject: "Predictive Analysis (PA)",
+    category: "DS",
+    path: "DS/4thyrSem1/Predictive_Analysis/unit_3.pptx",
+    size: 5444909
+  },
+  {
+    id: "ds-4thyrsem1-predictive-analysis-unit-3-midterm-2-pptx",
+    name: "PA-Unit 3 midterm 2",
+    subject: "Predictive Analysis (PA)",
+    category: "DS",
+    path: "DS/4thyrSem1/Predictive_Analysis/unit_3_midterm-2.pptx",
+    size: 9955395
+  },
+  {
+    id: "ds-4thyrsem1-predictive-analysis-unit-3cnn-pdf",
+    name: "PA-Unit 3 CNN",
+    subject: "Predictive Analysis (PA)",
+    category: "DS",
+    path: "DS/4thyrSem1/Predictive_Analysis/unit_3CNN.pdf",
+    size: 916335
   },
 
   // ── DS · Web & Social Media Analytics (WSMA) ────────────────────
@@ -2547,14 +2547,6 @@ window.ARCHIVE_DOCUMENTS = [
     size: 1413731
   },
   {
-    id: "ds-4thyrsem1-web-n-socialmedia-analytics-wsma-semexam-wtables-docx",
-    name: "WSMA Sem Exam wtables",
-    subject: "Web & Social Media Analytics (WSMA)",
-    category: "DS",
-    path: "DS/4thyrSem1/Web_n_SocialMedia_Analytics/WSMA_SemExam_wtables.docx",
-    size: 2129245
-  },
-  {
     id: "ds-4thyrsem1-web-n-socialmedia-analytics-wsma-semexam-docx",
     name: "WSMA Sem Exam",
     subject: "Web & Social Media Analytics (WSMA)",
@@ -2562,16 +2554,16 @@ window.ARCHIVE_DOCUMENTS = [
     path: "DS/4thyrSem1/Web_n_SocialMedia_Analytics/WSMA_SemExam.docx",
     size: 953127
   },
+  {
+    id: "ds-4thyrsem1-web-n-socialmedia-analytics-wsma-semexam-wtables-docx",
+    name: "WSMA Sem Exam wtables",
+    subject: "Web & Social Media Analytics (WSMA)",
+    category: "DS",
+    path: "DS/4thyrSem1/Web_n_SocialMedia_Analytics/WSMA_SemExam_wtables.docx",
+    size: 2129245
+  },
 
   // ── DS · Blockchain Technology (BCT) ────────────────────────────
-  {
-    id: "ds-4thyrsem2-blockchaintechnology-blockchain-units-iii-to-v-notes-with-diagrams-docx",
-    name: "Blockchain Units III to V Notes with Diagrams",
-    subject: "Blockchain Technology (BCT)",
-    category: "DS",
-    path: "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
-    size: 64945
-  },
   {
     id: "ds-4thyrsem2-blockchaintechnology-blockchain-technology-textbook-pdf",
     name: "Blockchain Technology Textbook",
@@ -2580,6 +2572,14 @@ window.ARCHIVE_DOCUMENTS = [
     path: "DS/4thyrSem2/BlockChainTechnology/blockchain-technology(TextBook).pdf",
     size: 12985316,
     githubOnly: true
+  },
+  {
+    id: "ds-4thyrsem2-blockchaintechnology-blockchain-units-iii-to-v-notes-with-diagrams-docx",
+    name: "Blockchain Units III to V Notes with Diagrams",
+    subject: "Blockchain Technology (BCT)",
+    category: "DS",
+    path: "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
+    size: 64945
   },
 
   // ── Lab_Codes · Big Data Analysis (BDA) ─────────────────────────
@@ -2639,7 +2639,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Web & Social Media Analytics (WSMA)",
     category: "Lab_Codes",
     path: "Lab_Codes/wsma.txt",
-    size: 19025
+    size: 18414
   },
   {
     id: "lab-codes-wsmafinal-txt",
@@ -2647,7 +2647,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Web & Social Media Analytics (WSMA)",
     category: "Lab_Codes",
     path: "Lab_Codes/wsmafinal.txt",
-    size: 19038
+    size: 18421
   },
 
   // ── PYQs · Image Processing (IP) ────────────────────────────────
@@ -2731,7 +2731,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "AI",
     category: "Keys",
     path: "Keys/ai.html",
-    size: 110934,
+    size: 110315,
     group: "Exam Keys"
   },
 
@@ -2742,7 +2742,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Automata Theory & Compiler Design (ATCD)",
     category: "Keys",
     path: "Keys/atcd.html",
-    size: 115411,
+    size: 114922,
     group: "Exam Keys"
   },
   {
@@ -2751,7 +2751,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Automata Theory & Compiler Design (ATCD)",
     category: "Keys",
     path: "Keys/atcdfull.html",
-    size: 74936,
+    size: 73685,
     group: "Exam Keys"
   },
 
@@ -2762,7 +2762,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Big Data Analysis (BDA)",
     category: "Keys",
     path: "Keys/bda.html",
-    size: 152969,
+    size: 151891,
     group: "Exam Keys"
   },
 
@@ -2773,7 +2773,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Cryptography & Network Security (CNS)",
     category: "Keys",
     path: "Keys/cns.html",
-    size: 98814,
+    size: 98039,
     group: "Exam Keys"
   },
 
@@ -2784,7 +2784,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Data Mining (DM)",
     category: "Keys",
     path: "Keys/data-mining.html",
-    size: 207390,
+    size: 205385,
     group: "Exam Keys"
   },
 
@@ -2795,7 +2795,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Design Thinking (DT)",
     category: "Keys",
     path: "Keys/dt-ans.html",
-    size: 159846,
+    size: 158170,
     group: "Exam Keys"
   },
   {
@@ -2804,7 +2804,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Design Thinking (DT)",
     category: "Keys",
     path: "Keys/dt.html",
-    size: 115813,
+    size: 115022,
     group: "Exam Keys"
   },
 
@@ -2815,7 +2815,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Formal Languages & Automata Theory (FLAT)",
     category: "Keys",
     path: "Keys/flat.html",
-    size: 110898,
+    size: 110432,
     group: "Exam Keys"
   },
   {
@@ -2824,7 +2824,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Formal Languages & Automata Theory (FLAT)",
     category: "Keys",
     path: "Keys/flatfull.html",
-    size: 76724,
+    size: 75482,
     group: "Exam Keys"
   },
 
@@ -2835,7 +2835,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Machine Learning (ML)",
     category: "Keys",
     path: "Keys/ml-ans.html",
-    size: 88831,
+    size: 87311,
     group: "Exam Keys"
   },
   {
@@ -2844,7 +2844,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Machine Learning (ML)",
     category: "Keys",
     path: "Keys/ml.html",
-    size: 71833,
+    size: 71137,
     group: "Exam Keys"
   },
   {
@@ -2853,7 +2853,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Machine Learning (ML)",
     category: "Keys",
     path: "Keys/mlxams.html",
-    size: 143078,
+    size: 141237,
     group: "Exam Keys"
   },
 
@@ -2864,7 +2864,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Natural Language Processing (NLP)",
     category: "Keys",
     path: "Keys/nlp.html",
-    size: 192604,
+    size: 189343,
     group: "Exam Keys"
   },
 
@@ -2875,7 +2875,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Predictive Analysis (PA)",
     category: "Keys",
     path: "Keys/predictive-analysis.html",
-    size: 95785,
+    size: 94640,
     group: "Exam Keys"
   },
 
@@ -2886,7 +2886,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Web & Social Media Analytics (WSMA)",
     category: "Keys",
     path: "Keys/wsma.html",
-    size: 99295,
+    size: 97782,
     group: "Exam Keys"
   },
 
@@ -2918,20 +2918,20 @@ window.ARCHIVE_DOCUMENTS = [
     size: 366162
   },
   {
-    id: "ztoa-files-final-year-project-2023-2027-project-stage-2-tentative-schedule-pdf",
-    name: "Project Stage 2 Tentative Schedule",
-    subject: "Final Year Project",
-    category: "ZtoA files",
-    path: "ZtoA files/Final_Year_Project/2023-2027/Project Stage 2 Tentative Schedule.pdf",
-    size: 293402
-  },
-  {
     id: "ztoa-files-final-year-project-2023-2027-project-stage1-sample-format-docx",
     name: "Project Stage 1 Sample Format",
     subject: "Final Year Project",
     category: "ZtoA files",
     path: "ZtoA files/Final_Year_Project/2023-2027/Project Stage1 Sample Format.docx",
     size: 187949
+  },
+  {
+    id: "ztoa-files-final-year-project-2023-2027-project-stage-2-tentative-schedule-pdf",
+    name: "Project Stage 2 Tentative Schedule",
+    subject: "Final Year Project",
+    category: "ZtoA files",
+    path: "ZtoA files/Final_Year_Project/2023-2027/Project Stage 2 Tentative Schedule.pdf",
+    size: 293402
   },
   {
     id: "ztoa-files-final-year-project-2023-2027-stage-1-viva-schedule-pdf",
