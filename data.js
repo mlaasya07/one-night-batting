@@ -24,7 +24,7 @@ window.ARCHIVE_DOCUMENTS = [
   // ── CSE · Design Algorithms and Analysis (DAA) ──────────────────
   {
     id: "cse-3rdyrsem1-daa-ada-impqs-mid2-pdf",
-    name: "ADA ImpQs Mid2",
+    name: "Algorithms Design and Analysis MID IMP QS",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_ImpQs_Mid2.pdf",
@@ -32,7 +32,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "cse-3rdyrsem1-daa-ada-unit1-pdf",
-    name: "ADA UNIT1",
+    name: "Algorithms Design and Analysis UNIT 1.1",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_UNIT1.pdf",
@@ -40,7 +40,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "cse-3rdyrsem1-daa-ada-unit2-3-1-pdf",
-    name: "ADA UNIT2&3.1",
+    name: "Algorithms Design and Analysis UNIT 2 & 3.1",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_UNIT2&3.1.pdf",
@@ -49,7 +49,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "cse-3rdyrsem1-daa-ada-unit3-2-4-pdf",
-    name: "ADA UNIT3.2&4",
+    name: "Algorithms Design and Analysis UNIT 3.2 & 4",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_UNIT3.2&4.pdf",
@@ -58,7 +58,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "cse-3rdyrsem1-daa-ada-unit5-1-pdf",
-    name: "ADA UNIT5.1",
+    name: "Algorithms Design and Analysis UNIT 5.1",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_UNIT5.1.pdf",
@@ -66,7 +66,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "cse-3rdyrsem1-daa-ada-unit5-2-pdf",
-    name: "ADA UNIT5.2",
+    name: "Algorithms Design and Analysis UNIT 5.2",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_UNIT5.2.pdf",
@@ -74,7 +74,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "cse-3rdyrsem1-daa-ada-unit5-3-pdf",
-    name: "ADA UNIT5.3",
+    name: "Algorithms Design and Analysis UNIT 5.3",
     subject: "Design Algorithms and Analysis (DAA)",
     category: "CSE",
     path: "CSE/3rdyrSem1/DAA/ADA_UNIT5.3.pdf",
@@ -1363,7 +1363,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit1-1-pdf",
-    name: "AI UNIT1.1",
+    name: "Artificial Intelligence UNIT 1.1",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT1.1.pdf",
@@ -1372,7 +1372,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit1-2-pdf",
-    name: "AI UNIT1.2",
+    name: "Artificial Intelligence UNIT 1.2",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT1.2.pdf",
@@ -1380,7 +1380,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit1-3-pdf",
-    name: "AI UNIT1.3",
+    name: "Artificial Intelligence UNIT 1.3",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT1.3.pdf",
@@ -1388,7 +1388,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit2-1-pdf",
-    name: "AI UNIT2.1",
+    name: "Artificial Intelligence UNIT 2.1",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT2.1.pdf",
@@ -1396,7 +1396,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit2-2-pdf",
-    name: "AI UNIT2.2",
+    name: "Artificial Intelligence UNIT 2.2",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT2.2.pdf",
@@ -1404,7 +1404,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit3-pdf",
-    name: "AI UNIT3",
+    name: "Artificial Intelligence UNIT 3",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT3.pdf",
@@ -1412,7 +1412,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit4-pdf",
-    name: "AI UNIT4",
+    name: "Artificial Intelligence UNIT 4",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT4.pdf",
@@ -1420,7 +1420,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-ai-ai-unit5-pdf",
-    name: "AI UNIT5",
+    name: "Artificial Intelligence UNIT 5",
     subject: "Artificial Intelligence (AI)",
     category: "DS",
     path: "DS/3rdyrSem1/AI/AI_UNIT5.pdf",
@@ -1573,7 +1573,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit1-1-pdf",
-    name: "SMD UNIT1.1",
+    name: "Spatial Multimedia Databases UNIT 1.1",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT1.1.pdf",
@@ -1581,7 +1581,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit1-2-pdf",
-    name: "SMD UNIT1.2",
+    name: "Spatial Multimedia Databases UNIT 1.2",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT1.2.pdf",
@@ -1589,7 +1589,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit1-3-pdf",
-    name: "SMD UNIT1.3",
+    name: "Spatial Multimedia Databases UNIT 1.3",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT1.3.pdf",
@@ -1597,7 +1597,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit1-4-pdf",
-    name: "SMD UNIT1.4",
+    name: "Spatial Multimedia Databases UNIT 1.4",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT1.4.pdf",
@@ -1605,7 +1605,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit2-1-pdf",
-    name: "SMD UNIT2.1",
+    name: "Spatial Multimedia Databases UNIT 2.1",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT2.1.pdf",
@@ -1613,7 +1613,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit2-2-pdf",
-    name: "SMD UNIT2.2",
+    name: "Spatial Multimedia Databases UNIT 2.2",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT2.2.pdf",
@@ -1621,7 +1621,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit2-3-pdf",
-    name: "SMD UNIT2.3",
+    name: "Spatial Multimedia Databases UNIT 2.3",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT2.3.pdf",
@@ -1629,7 +1629,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit2-4-pdf",
-    name: "SMD UNIT2.4",
+    name: "Spatial Multimedia Databases UNIT 2.4",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT2.4.pdf",
@@ -1637,7 +1637,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-3rdyrsem1-smd-smd-unit2-5-pdf",
-    name: "SMD UNIT2.5",
+    name: "Spatial Multimedia Databases UNIT 2.5",
     subject: "Spatial Multimedia Databases (SMD)",
     category: "DS",
     path: "DS/3rdyrSem1/SMD/SMD_UNIT2.5.pdf",
