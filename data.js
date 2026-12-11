@@ -2322,7 +2322,7 @@ window.ARCHIVE_DOCUMENTS = [
     subject: "Natural Language Processing (NLP)",
     category: "DS",
     path: "DS/4thyrSem1/Natural_Language_Processing/Difference_Between_FrameNet_and_PropBank.pdf",
-    size: 4063
+    size: 3930
   },
   {
     id: "ds-4thyrsem1-natural-language-processing-natural-language-processing-ramesh-babu-sir-notes-unit-1-to-5-pdf-pdf",
