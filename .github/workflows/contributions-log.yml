@@ -34,7 +34,7 @@ jobs:
           # collect commit info while we are still on main
           WHO=$(git log -1 --format='%an' "$SHA")
           MSG=$(git log -1 --format='%s' "$SHA" | sed 's/|/\//g')
-          DATE=$(TZ=UTC git log -1 --format='%cd' --date=format-local:'%Y-%m-%d %H:%M' "$SHA")
+          DATE=$(TZ=Asia/Kolkata git log -1 --format='%cd' --date=format-local:'%Y-%m-%d %H:%M' "$SHA")
           COUNT=$(git diff-tree --no-commit-id --name-only -r "$SHA" | wc -l)
           FILES=$(git -c core.quotepath=off diff-tree --no-commit-id --name-status -r "$SHA" \
                   | sed 's/|/\//g' | awk '{s=$1; $1=""; sub(/^ /,""); printf "%s %s<br>", s, $0}')
@@ -54,7 +54,7 @@ jobs:
           fi
 
           if [ ! -f "$LOG" ]; then
-            printf '# Contributions log\n\nAuto-generated after every push to main. Do not edit by hand. Rules for contributing are in [CONTRIBUTIONS.md](https://github.com/mlaasya07/one-night-batting/blob/main/CONTRIBUTIONS.md).\n\n| ✮ | Date (UTC) | Who | Commit | Files | Checkpoint |\n|---|---|---|---|---|---|\n' > "$LOG"
+            printf '# Contributions log\n\nAuto-generated after every push to main. Do not edit by hand. Rules for contributing are in [CONTRIBUTIONS.md](https://github.com/mlaasya07/one-night-batting/blob/main/CONTRIBUTIONS.md).\n\n| ✮ | Date (IST) | Who | Commit | Files | Checkpoint |\n|---|---|---|---|---|---|\n' > "$LOG"
           fi
 
           # skip if this commit is already logged

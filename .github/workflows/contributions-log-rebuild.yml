@@ -1,0 +1,78 @@
+name: Contributions log rebuild
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: contributions-log
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Rebuild contributions-log.md from history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          LOG=contributions-log.md
+          BRANCH=contributions-log
+
+          # latest check result per commit (newest run wins)
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/workflows/catalogue-check.yml/runs?branch=main&event=push&per_page=100" \
+            --jq '.workflow_runs[] | "\(.head_sha) \(.conclusion)"' | awk '!seen[$1]++' > /tmp/results.txt
+
+          # build rows oldest -> newest
+          : > /tmp/rows.txt
+          N=0
+          for SHA in $(git rev-list --first-parent --reverse HEAD); do
+            N=$((N+1))
+            SHORT=$(git rev-parse --short "$SHA")
+            WHO=$(git log -1 --format='%an' "$SHA")
+            MSG=$(git log -1 --format='%s' "$SHA" | sed 's/|/\//g')
+            DATE=$(TZ=Asia/Kolkata git log -1 --format='%cd' --date=format-local:'%Y-%m-%d %H:%M' "$SHA")
+            COUNT=$(git diff-tree --root -m --first-parent --no-commit-id --name-only -r "$SHA" | wc -l)
+            FILES=$(git -c core.quotepath=off diff-tree --root -m --first-parent --no-commit-id --name-status -r "$SHA" \
+                    | sed 's/|/\//g' | awk '{s=$1; $1=""; sub(/^ /,""); printf "%s %s<br>", s, $0}')
+
+            if [ "$COUNT" -eq 1 ]; then LABEL="1 file"; else LABEL="$COUNT files"; fi
+
+            R=$(grep "^$SHA " /tmp/results.txt | cut -d' ' -f2 || true)
+            case "$R" in
+              success) ICON="🟢 PASS" ;;
+              failure) ICON="🔴 FAIL" ;;
+              *)       ICON="⚪ n/a" ;;
+            esac
+
+            echo "| ✮$N | $DATE | $WHO | \`$SHORT\` $MSG | <details><summary>$LABEL</summary>$FILES</details> | $ICON |" >> /tmp/rows.txt
+          done
+
+          # header + rows, newest first
+          printf '# Contributions log\n\nAuto-generated after every push to main. Times are in IST. Do not edit by hand. Rules for contributing are in [CONTRIBUTIONS.md](https://github.com/mlaasya07/one-night-batting/blob/main/CONTRIBUTIONS.md).\n\n| ✮ | Date (IST) | Who | Commit | Files | Checkpoint |\n|---|---|---|---|---|---|\n' > /tmp/log.md
+          tac /tmp/rows.txt >> /tmp/log.md
+
+          # switch to the log branch (create it if missing)
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            git fetch origin "$BRANCH"
+            git checkout -f -B "$BRANCH" "origin/$BRANCH"
+          else
+            git checkout --orphan "$BRANCH"
+            git rm -rf . >/dev/null 2>&1 || true
+            git clean -fdx >/dev/null 2>&1 || true
+          fi
+
+          cp /tmp/log.md "$LOG"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$LOG"
+          git commit -m "Rebuild contributions log from history" || echo "No changes"
+          git push origin "$BRANCH"
