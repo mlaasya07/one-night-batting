@@ -43,9 +43,10 @@ jobs:
           if [ "$RESULT" = "success" ]; then ICON="🟢 PASS"; else ICON="🔴 FAIL"; fi
 
           # switch to the log branch (create it the first time)
+          # -f is needed because the runner sees line-ending noise on some Keys/*.html files
           if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
             git fetch origin "$BRANCH"
-            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git checkout -f -B "$BRANCH" "origin/$BRANCH"
           else
             git checkout --orphan "$BRANCH"
             git rm -rf . >/dev/null 2>&1 || true
