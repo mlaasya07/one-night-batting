@@ -29,7 +29,7 @@ const ROOT = requestedRoot
   : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogue.json'), 'utf8'));
 
-const INCLUDE = new Set(['pdf','ppt','pptx','doc','docx','txt','md','jpg','jpeg','png','gif','webp','svg','zip']);
+const INCLUDE = new Set(['pdf','ppt','pptx','doc','docx','xls','xlsx','txt','md','jpg','jpeg','png','gif','webp','svg','zip']);
 const TEXT_EXTENSIONS = new Set(['txt', 'md', 'html']);
 const SKIP_FILES = new Set(['first.txt', 'first.md']);
 const SKIP_DIRS = new Set(['node_modules']);

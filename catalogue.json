@@ -12,22 +12,34 @@
   "categories": [
     "CSE",
     "DS",
-    "Lab_Codes",
-    "PYQs",
     "Keys",
-    "ZtoA files",
-    "Placement_Cell"
+    "Lab_Codes",
+    "Placement_Cell",
+    "PYQs",
+    "ZtoA files"
   ],
   "exclude": [
     "ZtoA files/Test_Files"
   ],
   "subjects": {
     "CSE/3rdyrSem1/DAA": "Design Algorithms and Analysis (DAA)",
+
     "CSE/3rdyrSem2/FLAT": "Formal Languages & Automata Theory (FLAT)",
     "CSE/3rdyrSem2/NLP": "Natural Language Processing (NLP)",
 
-    "CSE/4thyrSem1/CNS": "Cryptography & Network Security (CNS)",
     "CSE/4thyrSem1/BlockChainTechnology": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/Notes": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/BlockChainTechnology/Unit Test Question Papers": "Blockchain Technology (BCT)",
+    "CSE/4thyrSem1/CNS": "Cryptography & Network Security (CNS)",
     "CSE/4thyrSem1/CompilerDesign": "Compiler Design (CD)",
     "CSE/4thyrSem1/DM": "Data Mining (DM)",
 
@@ -43,44 +55,49 @@
     "DS/2ndyrSem2/Operating_System": "Operating Systems",
     "DS/2ndyrSem2/Software_Engineering": "Software Engineering",
 
+    "DS/3rdyrSem1/ADA": "Algorithms Design and Analysis (ADA)",
+    "DS/3rdyrSem1/AI": "Artificial Intelligence (AI)",
     "DS/3rdyrSem1/Comp_Networks": "Computer Networks",
     "DS/3rdyrSem1/Intro_To_DataSci": "Introduction to Data Science",
     "DS/3rdyrSem1/SMD": "Spatial Multimedia Databases (SMD)",
-    "DS/3rdyrSem1/ADA": "Algorithms Design and Analysis (ADA)",
-    "DS/3rdyrSem1/AI": "Artificial Intelligence (AI)",
 
     "DS/3rdyrSem2/ATCD": "Automata Theory & Compiler Design (ATCD)",
     "DS/3rdyrSem2/Big_Data_Analysis": "Big Data Analysis (BDA)",
     "DS/3rdyrSem2/CNS": "Cryptography & Network Security (CNS)",
     "DS/3rdyrSem2/DT": "Design Thinking (DT)",
     "DS/3rdyrSem2/Machine_Learning": "Machine Learning (ML)",
-    
+
     "DS/4thyrSem1/Cloud_Computing": "Cloud Computing",
     "DS/4thyrSem1/Data_Mining": "Data Mining (DM)",
     "DS/4thyrSem1/Natural_Language_Processing": "Natural Language Processing (NLP)",
     "DS/4thyrSem1/Predictive_Analysis": "Predictive Analysis (PA)",
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics": "Web & Social Media Analytics (WSMA)",
+
     "DS/4thyrSem2/BlockChainTechnology": "Blockchain Technology (BCT)",
 
     "Lab_Codes": "Lab Codes",
+
+    "Placement_Cell": "Placement Cell 2026",
 
     "PYQs/2023-2027 batch papers/CSE": "Natural Language Processing (NLP)",
 
     "ZtoA files/Calendars": "Academic Calendars",
     "ZtoA files/Final_Year_Project/2023-2027": "Final Year Project",
     "ZtoA files/R22_Syllabus": "R22 Syllabus",
-    "ZtoA files/Templates": "Templates",
-    "Placement_Cell": "Placement Cell 2026"
+    "ZtoA files/Templates": "Templates"
   },
+
+
+
   "entries": {
 
+    "CSE/3rdyrSem1/DAA/ADA_ImpQs_Mid2.pdf": { "name": "Algorithms Design and Analysis MID IMP QS" },
     "CSE/3rdyrSem1/DAA/ADA_UNIT1.pdf": { "name": "Algorithms Design and Analysis UNIT 1.1" },
     "CSE/3rdyrSem1/DAA/ADA_UNIT2&3.1.pdf": { "name": "Algorithms Design and Analysis UNIT 2 & 3.1" },
     "CSE/3rdyrSem1/DAA/ADA_UNIT3.2&4.pdf": { "name": "Algorithms Design and Analysis UNIT 3.2 & 4" },
     "CSE/3rdyrSem1/DAA/ADA_UNIT5.1.pdf": { "name": "Algorithms Design and Analysis UNIT 5.1" },
     "CSE/3rdyrSem1/DAA/ADA_UNIT5.2.pdf": { "name": "Algorithms Design and Analysis UNIT 5.2" },
     "CSE/3rdyrSem1/DAA/ADA_UNIT5.3.pdf": { "name": "Algorithms Design and Analysis UNIT 5.3" },
-    "CSE/3rdyrSem1/DAA/ADA_ImpQs_Mid2.pdf": { "name": "Algorithms Design and Analysis MID IMP QS" },
 
 
     "CSE/3rdyrSem2/FLAT/FLAT_ProblemsForMid2.pdf": { "name": "FLAT Problems For Mid 2" },
@@ -99,14 +116,60 @@
     "CSE/3rdyrSem2/FLAT/Lecture13_MDFA_Only_for_FLAT.pdf": { "name": "Lecture 13 MDFA Only for FLAT" },
     "CSE/3rdyrSem2/FLAT/links.txt": { "name": "FLAT-Links" },
     "CSE/3rdyrSem2/FLAT/ProblemSet_Unit4_ATCD_n_FLAT.pdf": { "name": "Problem Set Unit 4 ATCD & FLAT" },
+
     "CSE/3rdyrSem2/NLP/NLP GPT NOTES.pdf": { "name": "NLP GPT NOTES" },
     "CSE/3rdyrSem2/NLP/NLP Intro1.pdf": { "name": "NLP Intro 1" },
     "CSE/3rdyrSem2/NLP/NLP unit5.pdf": { "name": "NLP unit 5" },
     "CSE/3rdyrSem2/NLP/Semantic_Parsing_Presentation.pdf": { "name": "NLP-Semantic Parsing Presentation" },
+    "CSE/3rdyrSem2/NLP/UNIT V Language Modeling.pdf": { "name": "NLP-UNIT V Language Modeling" },
     "CSE/3rdyrSem2/NLP/UNIT1_Tokens_Lexemes_Morphemes_Typology_NLP.pdf": { "name": "UNIT 1 Tokens Lexemes Morphemes Typology NLP" },
     "CSE/3rdyrSem2/NLP/Unit3.pdf": { "name": "NLP-Unit 3" },
-    "CSE/3rdyrSem2/NLP/UNIT V Language Modeling.pdf": { "name": "NLP-UNIT V Language Modeling" },
 
+
+    "CSE/4thyrSem1/BlockChainTechnology/bct-case-study-topics.xlsx": { "name": "BCT Case Study Topics", "githubOnly": true },
+    "CSE/4thyrSem1/BlockChainTechnology/Blockchain Technology Assignment.docx": { "name": "Blockchain Technology Assignment" },
+    "CSE/4thyrSem1/BlockChainTechnology/blockchain-technology(TextBook).pdf": { "name": "Blockchain Technology Textbook" },
+    "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx": { "name": "Blockchain Units III to V Notes with Diagrams" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/BCT_Classes_1_2_Student_Notes.docx": { "name": "BCT Unit 1 Classes 1 2 Student Notes" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/BCT_Classes_3_4_Student_Notes.docx": { "name": "BCT Unit 1 Classes 3 4 Student Notes" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/BCT_Classes_5_Student_Notes_Cryptocurrency.docx": { "name": "BCT Unit 1 Class 5 Student Notes Cryptocurrency" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class1_Why_Blockchain.pptx": { "name": "BCT Unit 1 Class 1 Why Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class2_Origin_Evolution_Components.pptx": { "name": "BCT Unit 1 Class 2 Origin Evolution Components" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class3_4_Blockchain_Fundamentals.pptx": { "name": "BCT Unit 1 Class 3 4 Blockchain Fundamentals" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class5_Cryptocurrency_Fundamentals.pptx": { "name": "BCT Unit 1 Class 5 Cryptocurrency Fundamentals" },
+
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Class 1 - Ethereum Blockchain.docx": { "name": "BCT Unit 2 Notes Class 1 Ethereum Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Class 2 - Ethereum Blockchain.docx": { "name": "BCT Unit 2 Notes Class 2 Ethereum Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Class 3 - Ethereum Blockchain.docx": { "name": "BCT Unit 2 Notes Class 3 Ethereum Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Unit2_Bitcoin_Mining_PoW_Notes.docx": { "name": "BCT Unit 2 Notes Bitcoin Mining PoW" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Unit2_Bitcoin_Transactions_UTXOs_Notes.docx": { "name": "BCT Unit 2 Notes Bitcoin Transactions UTXOs" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Unit2_Public_Blockchain_Bitcoin_Notes.docx": { "name": "BCT Unit 2 Notes Public Blockchain Bitcoin" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class 1 - Ethereum Blockchain.pdf": { "name": "BCT Unit 2 Class 1 Ethereum Blockchain (PDF)" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class 1 - Ethereum Blockchain.pptx": { "name": "BCT Unit 2 Class 1 Ethereum Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class 2 - Ethereum Blockchain.pptx": { "name": "BCT Unit 2 Class 2 Ethereum Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class_1_Public_Blockchain_Bitcoin-Intro.pptx": { "name": "BCT Unit 2 Class 1 Public Blockchain Bitcoin Intro" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class_2_Bitcoin.pptx": { "name": "BCT Unit 2 Class 2 Bitcoin" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class_3_Bitcoin_Transactions_UTXOs.pptx": { "name": "BCT Unit 2 Class 3 Bitcoin Transactions UTXOs" },
+
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class1_Private_Blockchain.docx": { "name": "BCT Unit 3 Notes Class 1 Private Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class2_Private_Blockchain.docx": { "name": "BCT Unit 3 Notes Class 2 Private Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class3_Consortium_Blockchain.docx": { "name": "BCT Unit 3 Notes Class 3 Consortium Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class4_Fabric_Ripple_Corda.docx": { "name": "BCT Unit 3 Notes Class 4 Fabric Ripple Corda" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/ICO_Tokenomics_Class_Notes.docx": { "name": "BCT Unit 3 Notes ICO Tokenomics" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class1_Private_Blockchain.pptx": { "name": "BCT Unit 3 Class 1 Private Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class2_Private_Blockchain.pptx": { "name": "BCT Unit 3 Class 2 Private Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class3_Consortium_Blockchain.pptx": { "name": "BCT Unit 3 Class 3 Consortium Blockchain" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class4_Fabric_Ripple_Corda.pptx": { "name": "BCT Unit 3 Class 4 Fabric Ripple Corda" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/ICO_Tokenomics.pptx": { "name": "BCT Unit 3 ICO Tokenomics" },
+
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/Notes/Blockchain_Security_Notes.docx": { "name": "BCT Unit 4 Notes Blockchain Security" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/Notes/Ch11_Limitations_Challenges_Notes.docx": { "name": "BCT Unit 4 Notes Ch 11 Limitations Challenges" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX/Blockchain_CIAR_Continued_Performance_Slides.pptx": { "name": "BCT Unit 4 CIAR Continued Performance Slides" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX/Blockchain_Identity_Contracts_Fabric_Slides.pptx": { "name": "BCT Unit 4 Identity Contracts Fabric Slides" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX/Blockchain_Security_Slides.pptx": { "name": "BCT Unit 4 Security Slides" },
+
+    "CSE/4thyrSem1/BlockChainTechnology/Unit Test Question Papers/Unit1_Test_Answer_Key.docx": { "name": "BCT Unit 1 Test Answer Key" },
+    "CSE/4thyrSem1/BlockChainTechnology/Unit Test Question Papers/Unit_1_Test.docx": { "name": "BCT Unit 1 Test" },
 
     "CSE/4thyrSem1/CNS/3. CNS UNIT-3 R20 (1).pdf": { "name": "3. CNS UNIT 3 R20" },
     "CSE/4thyrSem1/CNS/4. CNS UNIT-4 R20 (1).pdf": { "name": "4. CNS UNIT 4 R20" },
@@ -126,16 +189,14 @@
     "CSE/4thyrSem1/CNS/SMIME.pdf": { "name": "CNS-SMIME" },
     "CSE/4thyrSem1/CNS/studyMaterial_LastUnits.pdf": { "name": "CNS-Study Material Last Units" },
     "CSE/4thyrSem1/CNS/unit 5 cns_casestudy_notes.pdf": { "name": "Unit 5 CNS casestudy notes" },
-    "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx": { "name": "Blockchain Units III to V Notes with Diagrams" },
-    "CSE/4thyrSem1/BlockChainTechnology/blockchain-technology(TextBook).pdf": { "name": "Blockchain Technology Textbook" },
-    "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx": { "name": "Blockchain Units III to V Notes with Diagrams" },
-    "DS/4thyrSem2/BlockChainTechnology/blockchain-technology(TextBook).pdf": { "name": "Blockchain Technology Textbook" },
+
     "CSE/4thyrSem1/CompilerDesign/CD QB mid-2.pdf": { "name": "CD QB mid 2" },
     "CSE/4thyrSem1/CompilerDesign/CD-QUESTION BANK-MID-1.pdf": { "name": "CD QUESTION BANK MID 1" },
     "CSE/4thyrSem1/CompilerDesign/UNIT-2 Parsers.pdf": { "name": "Compiler Design-UNIT 2 Parsers" },
     "CSE/4thyrSem1/CompilerDesign/UNIT-3 SDD Part 2.pdf": { "name": "Compiler Design-UNIT 3 SDD Part 2" },
     "CSE/4thyrSem1/CompilerDesign/UNIT-3 SDD.pdf": { "name": "Compiler Design-UNIT 3 SDD" },
     "CSE/4thyrSem1/CompilerDesign/UNIT-4,5(partial).pdf": { "name": "Compiler Design-UNIT 4,5(partial)" },
+
     "CSE/4thyrSem1/DM/Association to correlations.pdf": { "name": "Data Mining-Association to correlations" },
     "CSE/4thyrSem1/DM/DecisionTreesBoostingExampleProblem.pdf": { "name": "Data Mining-Decision Trees Boosting Example Problem" },
     "CSE/4thyrSem1/DM/DM mid-2  questions.docx": { "name": "DM mid 2 questions" },
@@ -144,7 +205,6 @@
     "CSE/4thyrSem1/DM/KNN .pdf": { "name": "Data Mining-KNN" },
     "CSE/4thyrSem1/DM/NeuralNetworks .pdf": { "name": "Data Mining-Neural Networks" },
     "CSE/4thyrSem1/DM/Rule Based Classification.pdf": { "name": "Data Mining-Rule Based Classification" },
-    "CSE/4thyrSem1/DM/Unit 4 ClusterAnalysis  Short notes.pdf": { "name": "Data Mining-Unit 4 Cluster Analysis Short notes" },
     "CSE/4thyrSem1/DM/Unit -1 Data Mining Lec-1.pptx": { "name": "Unit 1 Data Mining Lec 1" },
     "CSE/4thyrSem1/DM/Unit -1 Data Mining Lect 2_3_4.pptx": { "name": "Unit 1 Data Mining Lect 2 3 4" },
     "CSE/4thyrSem1/DM/Unit -1 Data Mining part-2.pptx": { "name": "Unit 1 Data Mining part 2" },
@@ -154,16 +214,20 @@
     "CSE/4thyrSem1/DM/Unit -2 Part-3.pptx": { "name": "Data Mining-Unit 2 Part 3" },
     "CSE/4thyrSem1/DM/Unit -3 Part-1.pptx": { "name": "Data Mining-Unit 3 Part 1" },
     "CSE/4thyrSem1/DM/Unit -4 Data Mining textbook notes.pptx": { "name": "Unit 4 Data Mining textbook notes" },
+    "CSE/4thyrSem1/DM/Unit 4 ClusterAnalysis  Short notes.pdf": { "name": "Data Mining-Unit 4 Cluster Analysis Short notes" },
     "CSE/4thyrSem1/DM/Unit-3 Basics .pptx": { "name": "Data Mining-Unit 3 Basics" },
     "CSE/4thyrSem1/DM/Unit-3 Basics.pdf": { "name": "Data Mining-Unit 3 Basics" },
     "CSE/4thyrSem1/DM/Unit-3 SVM_KNN_RB_NN.pdf": { "name": "Data Mining-Unit 3 SVM KNN RB NN" },
     "CSE/4thyrSem1/DM/Unit-4 OutlierAnalysis  short notes.pdf": { "name": "Data Mining-Unit 4 Outlier Analysis short notes" },
     "CSE/4thyrSem1/DM/Unit-5  Web Spatial Temporal Mining.pdf": { "name": "Data Mining-Unit 5 Web Spatial Temporal Mining" },
 
+
     "DS/2ndyrSem1/COA/Unit I part A.pdf": { "name": "COA-Unit I part A" },
     "DS/2ndyrSem1/COA/Unit I part B.pdf": { "name": "COA-Unit I part B" },
     "DS/2ndyrSem1/COA/Unit I part C.pdf": { "name": "COA-Unit I part C" },
+
     "DS/2ndyrSem1/COSM/Probability-1.pdf": { "name": "COSM-Probability 1" },
+
     "DS/2ndyrSem1/Data_Structures_in_C/BnB+Trees.pdf": { "name": "Data Structures-BnB+Trees" },
     "DS/2ndyrSem1/Data_Structures_in_C/BST_Notes1.pdf": { "name": "Data Structures-BST Notes1" },
     "DS/2ndyrSem1/Data_Structures_in_C/Complete_Notes.pdf": { "name": "Data Structures-Complete Notes" },
@@ -178,11 +242,13 @@
     "DS/2ndyrSem1/Data_Structures_in_C/Quick_Sort.pdf": { "name": "Data Structures-Quick Sort" },
     "DS/2ndyrSem1/Data_Structures_in_C/Sorting.pdf": { "name": "Data Structures-Sorting" },
     "DS/2ndyrSem1/Data_Structures_in_C/Traversal.pdf": { "name": "Data Structures-Traversal" },
+
     "DS/2ndyrSem1/Digital_Electronics/all units - Question Bank.pdf": { "name": "Digital Electronics-All units - Question Bank" },
     "DS/2ndyrSem1/Digital_Electronics/Digital Design (3rd Edition) Textbook.pdf": { "name": "Digital Design (3rd Edition) Textbook" },
+    "DS/2ndyrSem1/Digital_Electronics/UNIT - 4_DLD_PLDs.pdf": { "name": "UNIT 4 DLD PLDs" },
     "DS/2ndyrSem1/Digital_Electronics/unit 4.pdf": { "name": "Digital Electronics-Unit 4" },
     "DS/2ndyrSem1/Digital_Electronics/unit 5.pdf": { "name": "Digital Electronics-Unit 5" },
-    "DS/2ndyrSem1/Digital_Electronics/UNIT - 4_DLD_PLDs.pdf": { "name": "UNIT 4 DLD PLDs" },
+
     "DS/2ndyrSem1/JAVA/01 Introduction to Java.pdf": { "name": "01 Introduction to Java" },
     "DS/2ndyrSem1/JAVA/example codes.pdf": { "name": "Java-Example codes" },
     "DS/2ndyrSem1/JAVA/Java-Threads&SynchF.pdf": { "name": "Java-Threads & SynchF" },
@@ -194,22 +260,25 @@
     "DS/2ndyrSem2/Business_Economics_n_Financial_Analysis/important questions of all units.pdf": { "name": "BEFA-Important questions of all units" },
     "DS/2ndyrSem2/Business_Economics_n_Financial_Analysis/Unit-4. Financial accounting.pdf": { "name": "BEFA-Unit 4. Financial accounting" },
     "DS/2ndyrSem2/Business_Economics_n_Financial_Analysis/Unit-5. Ratio Analysis.pdf": { "name": "BEFA-Unit 5. Ratio Analysis" },
+
     "DS/2ndyrSem2/DBMS/ImportantQforMid1.pdf": { "name": "DBMS-Important Qfor Mid 1" },
     "DS/2ndyrSem2/DBMS/ImportantQforMid2.pdf": { "name": "DBMS-Important Qfor Mid 2" },
     "DS/2ndyrSem2/DBMS/ImpQs_Sem.pdf": { "name": "DBMS-Imp Qs Sem" },
-    "DS/2ndyrSem2/DBMS/Unit3-1.pdf": { "name": "DBMS-Unit 3-1" },
     "DS/2ndyrSem2/DBMS/unit 1-1.pdf": { "name": "DBMS-Unit 1-1" },
     "DS/2ndyrSem2/DBMS/unit 1-2.pdf": { "name": "DBMS-Unit 1-2" },
-    "DS/2ndyrSem2/DBMS/Unit 3-2.pdf": { "name": "DBMS-Unit 3-2" },
     "DS/2ndyrSem2/DBMS/unit-2.pdf": { "name": "DBMS-Unit 2" },
+    "DS/2ndyrSem2/DBMS/Unit3-1.pdf": { "name": "DBMS-Unit 3-1" },
+    "DS/2ndyrSem2/DBMS/Unit 3-2.pdf": { "name": "DBMS-Unit 3-2" },
     "DS/2ndyrSem2/DBMS/unit-4.pdf": { "name": "DBMS-Unit 4" },
     "DS/2ndyrSem2/DBMS/Unit-5.pdf": { "name": "DBMS-Unit 5" },
+
     "DS/2ndyrSem2/Discrete_Mathematics/DM-chapter-3.pdf": { "name": "DM chapter 3" },
     "DS/2ndyrSem2/Discrete_Mathematics/Model_Mid_DM_Exam_Paper.pdf": { "name": "Model Mid DM Exam Paper" },
     "DS/2ndyrSem2/Discrete_Mathematics/unit-1.pdf": { "name": "Discrete Mathematics-Unit 1" },
     "DS/2ndyrSem2/Discrete_Mathematics/unit-2.pdf": { "name": "Discrete Mathematics-Unit 2" },
     "DS/2ndyrSem2/Discrete_Mathematics/unit-4.pdf": { "name": "Discrete Mathematics-Unit 4" },
     "DS/2ndyrSem2/Discrete_Mathematics/unit-5.pdf": { "name": "Discrete Mathematics-Unit 5" },
+
     "DS/2ndyrSem2/Operating_System/OS_LAB_1.pdf": { "name": "OS LAB 1" },
     "DS/2ndyrSem2/Operating_System/OS_Practice_Q_mid2.pdf": { "name": "OS Practice Q mid 2" },
     "DS/2ndyrSem2/Operating_System/OS_UNIT_1_not_complete.pdf": { "name": "OS UNIT 1 not complete" },
@@ -220,6 +289,7 @@
     "DS/2ndyrSem2/Operating_System/OS_UNIT_5_RajeevSirPart.pdf": { "name": "OS UNIT 5 Rajeev Sir Part" },
     "DS/2ndyrSem2/Operating_System/OS_UNIT_5_SouravSirPart.pdf": { "name": "OS UNIT 5 Sourav Sir Part" },
     "DS/2ndyrSem2/Operating_System/Presentation_Lab.pdf": { "name": "Operating Systems-Presentation Lab" },
+
     "DS/2ndyrSem2/Software_Engineering/2_blackbox-problems.pdf": { "name": "Software Engineering-2 blackbox problems" },
     "DS/2ndyrSem2/Software_Engineering/3_debugging_in_testing.pdf": { "name": "Software Engineering-3 debugging in testing" },
     "DS/2ndyrSem2/Software_Engineering/4_SE_Unit_4_softwareMetrics.pdf": { "name": "4 SE Unit 4 software Metrics" },
@@ -238,6 +308,24 @@
     "DS/2ndyrSem2/Software_Engineering/unit-5-1.pdf": { "name": "Software Engineering-Unit 5-1" },
 
 
+    "DS/3rdyrSem1/ADA/ADA_ImpQs_Mid2.pdf": { "name": "Algorithms Design and Analysis MID IMP QS" },
+    "DS/3rdyrSem1/ADA/ADA_UNIT1.pdf": { "name": "Algorithms Design and Analysis UNIT 1.1" },
+    "DS/3rdyrSem1/ADA/ADA_UNIT2&3.1.pdf": { "name": "Algorithms Design and Analysis UNIT 2 & 3.1" },
+    "DS/3rdyrSem1/ADA/ADA_UNIT3.2&4.pdf": { "name": "Algorithms Design and Analysis UNIT 3.2 & 4" },
+    "DS/3rdyrSem1/ADA/ADA_UNIT5.1.pdf": { "name": "Algorithms Design and Analysis UNIT 5.1" },
+    "DS/3rdyrSem1/ADA/ADA_UNIT5.2.pdf": { "name": "Algorithms Design and Analysis UNIT 5.2" },
+    "DS/3rdyrSem1/ADA/ADA_UNIT5.3.pdf": { "name": "Algorithms Design and Analysis UNIT 5.3" },
+
+    "DS/3rdyrSem1/AI/AI_TextBook.pdf": { "name": "Artificial Intelligence Textbook" },
+    "DS/3rdyrSem1/AI/AI_UNIT1.1.pdf": { "name": "Artificial Intelligence UNIT 1.1" },
+    "DS/3rdyrSem1/AI/AI_UNIT1.2.pdf": { "name": "Artificial Intelligence UNIT 1.2" },
+    "DS/3rdyrSem1/AI/AI_UNIT1.3.pdf": { "name": "Artificial Intelligence UNIT 1.3" },
+    "DS/3rdyrSem1/AI/AI_UNIT2.1.pdf": { "name": "Artificial Intelligence UNIT 2.1" },
+    "DS/3rdyrSem1/AI/AI_UNIT2.2.pdf": { "name": "Artificial Intelligence UNIT 2.2" },
+    "DS/3rdyrSem1/AI/AI_UNIT3.pdf": { "name": "Artificial Intelligence UNIT 3" },
+    "DS/3rdyrSem1/AI/AI_UNIT4.pdf": { "name": "Artificial Intelligence UNIT 4" },
+    "DS/3rdyrSem1/AI/AI_UNIT5.pdf": { "name": "Artificial Intelligence UNIT 5" },
+
     "DS/3rdyrSem1/Comp_Networks/Andrew S. Tanenbaum - Computer Networks Textbook.pdf": { "name": "Andrew S. Tanenbaum - Computer Networks Textbook" },
     "DS/3rdyrSem1/Comp_Networks/unit 1 pt1.pdf": { "name": "Computer Networks-Unit 1 pt1" },
     "DS/3rdyrSem1/Comp_Networks/unit 1 pt2.pdf": { "name": "Computer Networks-Unit 1 pt2" },
@@ -248,29 +336,15 @@
     "DS/3rdyrSem1/Comp_Networks/unit 5 pt1.pdf": { "name": "Computer Networks-Unit 5 pt1" },
     "DS/3rdyrSem1/Comp_Networks/unit 5 pt2.pdf": { "name": "Computer Networks-Unit 5 pt2" },
     "DS/3rdyrSem1/Comp_Networks/unit 5 pt3.pdf": { "name": "Computer Networks-Unit 5 pt3" },
+
     "DS/3rdyrSem1/Intro_To_DataSci/Doing Data Science Textbook.pdf": { "name": "Doing Data Science Textbook" },
     "DS/3rdyrSem1/Intro_To_DataSci/IDS_Mid1_impqs.pdf": { "name": "Intro to Data Science Mid1 Important Questions" },
     "DS/3rdyrSem1/Intro_To_DataSci/IDS_Mid2_impqs.pdf": { "name": "Intro to Data Science Mid2 Important Questions" },
     "DS/3rdyrSem1/Intro_To_DataSci/IDS_Sem_impqs.pdf": { "name": "Intro to Data Science Sem Important Questions" },
-    "DS/3rdyrSem1/ADA/ADA_UNIT1.pdf": { "name": "Algorithms Design and Analysis UNIT 1.1" },
-    "DS/3rdyrSem1/ADA/ADA_UNIT2&3.1.pdf": { "name": "Algorithms Design and Analysis UNIT 2 & 3.1" },
-    "DS/3rdyrSem1/ADA/ADA_UNIT3.2&4.pdf": { "name": "Algorithms Design and Analysis UNIT 3.2 & 4" },
-    "DS/3rdyrSem1/ADA/ADA_UNIT5.1.pdf": { "name": "Algorithms Design and Analysis UNIT 5.1" },
-    "DS/3rdyrSem1/ADA/ADA_UNIT5.2.pdf": { "name": "Algorithms Design and Analysis UNIT 5.2" },
-    "DS/3rdyrSem1/ADA/ADA_UNIT5.3.pdf": { "name": "Algorithms Design and Analysis UNIT 5.3" },
-    "DS/3rdyrSem1/ADA/ADA_ImpQs_Mid2.pdf": { "name": "Algorithms Design and Analysis MID IMP QS" },
-    "DS/3rdyrSem1/AI/AI_UNIT1.1.pdf": { "name": "Artificial Intelligence UNIT 1.1" },
-    "DS/3rdyrSem1/AI/AI_UNIT1.2.pdf": { "name": "Artificial Intelligence UNIT 1.2" },
-    "DS/3rdyrSem1/AI/AI_UNIT1.3.pdf": { "name": "Artificial Intelligence UNIT 1.3" },
-    "DS/3rdyrSem1/AI/AI_UNIT2.1.pdf": { "name": "Artificial Intelligence UNIT 2.1" },
-    "DS/3rdyrSem1/AI/AI_UNIT2.2.pdf": { "name": "Artificial Intelligence UNIT 2.2" },
-    "DS/3rdyrSem1/AI/AI_UNIT3.pdf": { "name": "Artificial Intelligence UNIT 3" },
-    "DS/3rdyrSem1/AI/AI_UNIT4.pdf": { "name": "Artificial Intelligence UNIT 4" },
-    "DS/3rdyrSem1/AI/AI_UNIT5.pdf": { "name": "Artificial Intelligence UNIT 5" },
-    "DS/3rdyrSem1/AI/AI_TextBook.pdf": { "name": "Artificial Intelligence Textbook" },
-    "DS/3rdyrSem1/SMD/SMD_Textbook.pdf": { "name": "Spatial Multimedia Databases Textbook" },
+
     "DS/3rdyrSem1/SMD/SMD_Mid2_impqs.pdf": { "name": "Spatial Multimedia Databases MID2 IMP QS" },
     "DS/3rdyrSem1/SMD/SMD_Sem_impqs.pdf": { "name": "Spatial Multimedia Databases SEM IMP QS" },
+    "DS/3rdyrSem1/SMD/SMD_Textbook.pdf": { "name": "Spatial Multimedia Databases Textbook" },
     "DS/3rdyrSem1/SMD/SMD_UNIT1.1.pdf": { "name": "Spatial Multimedia Databases UNIT 1.1" },
     "DS/3rdyrSem1/SMD/SMD_UNIT1.2.pdf": { "name": "Spatial Multimedia Databases UNIT 1.2" },
     "DS/3rdyrSem1/SMD/SMD_UNIT1.3.pdf": { "name": "Spatial Multimedia Databases UNIT 1.3" },
@@ -280,8 +354,6 @@
     "DS/3rdyrSem1/SMD/SMD_UNIT2.3.pdf": { "name": "Spatial Multimedia Databases UNIT 2.3" },
     "DS/3rdyrSem1/SMD/SMD_UNIT2.4.pdf": { "name": "Spatial Multimedia Databases UNIT 2.4" },
     "DS/3rdyrSem1/SMD/SMD_UNIT2.5.pdf": { "name": "Spatial Multimedia Databases UNIT 2.5" },
-    
-
 
 
     "DS/3rdyrSem2/ATCD/Lecture1_IntroToAutomataTheory.pdf": { "name": "ATCD-Lecture 1 Intro To Automata Theory" },
@@ -298,9 +370,10 @@
     "DS/3rdyrSem2/ATCD/Lecture12.pdf": { "name": "ATCD-Lecture 12" },
     "DS/3rdyrSem2/ATCD/Lecture-14_ATCD.pdf": { "name": "Lecture 14 ATCD" },
     "DS/3rdyrSem2/ATCD/links.txt": { "name": "ATCD-Links" },
+    "DS/3rdyrSem2/ATCD/ProblemsForMid1.pdf": { "name": "ATCD-Problems For Mid 1" },
     "DS/3rdyrSem2/ATCD/ProblemSet_Mid2_ATCD.pdf": { "name": "Problem Set Mid 2 ATCD" },
     "DS/3rdyrSem2/ATCD/ProblemSet_Unit4_ATCD_n_FLAT.pdf": { "name": "Problem Set Unit 4 ATCD & FLAT" },
-    "DS/3rdyrSem2/ATCD/ProblemsForMid1.pdf": { "name": "ATCD-Problems For Mid 1" },
+
     "DS/3rdyrSem2/Big_Data_Analysis/BDA_LAB_Linux_Basic_Commands_and_Java_Env_Variables.pdf": { "name": "BDA LAB Linux Basic Commands and Java Env Variables" },
     "DS/3rdyrSem2/Big_Data_Analysis/BDA_Mid2_Important Questions.pdf": { "name": "BDA Mid 2 Important Questions" },
     "DS/3rdyrSem2/Big_Data_Analysis/HadoopSecUnit.pdf": { "name": "BDA-Hadoop Sec Unit" },
@@ -308,11 +381,12 @@
     "DS/3rdyrSem2/Big_Data_Analysis/notesforBDA-Updated.pdf": { "name": "BDA-Notes (Updated)" },
     "DS/3rdyrSem2/Big_Data_Analysis/UnitIII-BDA.pdf": { "name": "Unit III BDA" },
     "DS/3rdyrSem2/Big_Data_Analysis/UnitIV-BDA.pdf": { "name": "Unit IV BDA" },
+
     "DS/3rdyrSem2/CNS/cns lab record .pdf": { "name": "CNS Lab Record" },
-    "DS/3rdyrSem2/CNS/CNS-UNIT21-SymmetricCiphers (1).pdf": { "name": "CNS UNIT 21 Symmetric Ciphers" },
-    "DS/3rdyrSem2/CNS/CNS-UNIT22.pdf": { "name": "CNS UNIT 22" },
     "DS/3rdyrSem2/CNS/CNS_UNIT-11.pdf": { "name": "CNS UNIT 11" },
     "DS/3rdyrSem2/CNS/CNS_UNIT-12.pdf": { "name": "CNS UNIT 12" },
+    "DS/3rdyrSem2/CNS/CNS-UNIT21-SymmetricCiphers (1).pdf": { "name": "CNS UNIT 21 Symmetric Ciphers" },
+    "DS/3rdyrSem2/CNS/CNS-UNIT22.pdf": { "name": "CNS UNIT 22" },
     "DS/3rdyrSem2/CNS/CNS_UNIT-32.pdf": { "name": "CNS UNIT 32" },
     "DS/3rdyrSem2/CNS/CNS_UNIT-41.pdf": { "name": "CNS UNIT 41" },
     "DS/3rdyrSem2/CNS/CNS_UNIT-51.pdf": { "name": "CNS UNIT 51" },
@@ -320,12 +394,14 @@
     "DS/3rdyrSem2/CNS/Cryptography and Network Security Principles and Practice (6th Edition) (William Stallings).pdf": { "name": "Cryptography and Network Security Principles and Practice (6th Edition) (William Stallings)" },
     "DS/3rdyrSem2/CNS/SMPC.pdf": { "name": "CNS-SMPC" },
     "DS/3rdyrSem2/CNS/SSS1.pdf": { "name": "CNS-SSS1" },
+
     "DS/3rdyrSem2/DT/DT QUESTIONS_Imp_Mid1.pdf": { "name": "DT QUESTIONS Imp Mid 1" },
-    "DS/3rdyrSem2/DT/DT UNIT-3.pdf": { "name": "DT UNIT 3" },
     "DS/3rdyrSem2/DT/DT-Unit-1.pdf": { "name": "DT Unit 1" },
     "DS/3rdyrSem2/DT/DT-Unit-2.pdf": { "name": "DT Unit 2" },
+    "DS/3rdyrSem2/DT/DT UNIT-3.pdf": { "name": "DT UNIT 3" },
     "DS/3rdyrSem2/DT/DT-UNIT-4.pdf": { "name": "DT UNIT 4" },
     "DS/3rdyrSem2/DT/UNIT-5.pdf": { "name": "DT-UNIT 5" },
+
     "DS/3rdyrSem2/Machine_Learning/ML_MID1_THEORY.pdf": { "name": "ML MID 1 THEORY" },
     "DS/3rdyrSem2/Machine_Learning/ML_MID2_THEORY.pdf": { "name": "ML MID 2 THEORY" },
 
@@ -344,6 +420,7 @@
     "DS/4thyrSem1/Cloud_Computing/Cloud_Computing_Part_B_All_60.docx": { "name": "Cloud Computing Part B All 60" },
     "DS/4thyrSem1/Cloud_Computing/SOA as Technology Drivers for Cloud Computing.pdf": { "name": "SOA as Technology Drivers for Cloud Computing" },
     "DS/4thyrSem1/Cloud_Computing/web 2.0 and 3.0.pptx": { "name": "Cloud Computing-Web 2.0 and 3.0" },
+
     "DS/4thyrSem1/Data_Mining/Association to correlations.pdf": { "name": "Data Mining-Association to correlations" },
     "DS/4thyrSem1/Data_Mining/DecisionTreesBoostingExampleProblem.pdf": { "name": "Data Mining-Decision Trees Boosting Example Problem" },
     "DS/4thyrSem1/Data_Mining/DM mid-2  questions.docx": { "name": "DM mid 2 questions" },
@@ -353,7 +430,6 @@
     "DS/4thyrSem1/Data_Mining/NeuralNetworks .pdf": { "name": "Data Mining-Neural Networks" },
     "DS/4thyrSem1/Data_Mining/PJ_Guide_DM_Mid-2.docx": { "name": "Data Mining Project Guide - Mid 2" },
     "DS/4thyrSem1/Data_Mining/Rule Based Classification.pdf": { "name": "Data Mining-Rule Based Classification" },
-    "DS/4thyrSem1/Data_Mining/Unit 4 ClusterAnalysis  Short notes.pdf": { "name": "Data Mining-Unit 4 Cluster Analysis Short notes" },
     "DS/4thyrSem1/Data_Mining/Unit -1 Data Mining Lec-1.pptx": { "name": "Unit 1 Data Mining Lec 1" },
     "DS/4thyrSem1/Data_Mining/Unit -1 Data Mining Lect 2_3_4.pptx": { "name": "Unit 1 Data Mining Lect 2 3 4" },
     "DS/4thyrSem1/Data_Mining/Unit -1 Data Mining part-2.pptx": { "name": "Unit 1 Data Mining part 2" },
@@ -363,11 +439,13 @@
     "DS/4thyrSem1/Data_Mining/Unit -2 Part-3.pptx": { "name": "Data Mining-Unit 2 Part 3" },
     "DS/4thyrSem1/Data_Mining/Unit -3 Part-1.pptx": { "name": "Data Mining-Unit 3 Part 1" },
     "DS/4thyrSem1/Data_Mining/Unit -4 Data Mining textbook notes.pptx": { "name": "Unit 4 Data Mining textbook notes" },
+    "DS/4thyrSem1/Data_Mining/Unit 4 ClusterAnalysis  Short notes.pdf": { "name": "Data Mining-Unit 4 Cluster Analysis Short notes" },
     "DS/4thyrSem1/Data_Mining/Unit-3 Basics .pptx": { "name": "Data Mining-Unit 3 Basics" },
     "DS/4thyrSem1/Data_Mining/Unit-3 Basics.pdf": { "name": "Data Mining-Unit 3 Basics" },
     "DS/4thyrSem1/Data_Mining/Unit-3 SVM_KNN_RB_NN.pdf": { "name": "Data Mining-Unit 3 SVM KNN RB NN" },
     "DS/4thyrSem1/Data_Mining/Unit-4 OutlierAnalysis  short notes.pdf": { "name": "Data Mining-Unit 4 Outlier Analysis short notes" },
     "DS/4thyrSem1/Data_Mining/Unit-5  Web Spatial Temporal Mining.pdf": { "name": "Data Mining-Unit 5 Web Spatial Temporal Mining" },
+
     "DS/4thyrSem1/Natural_Language_Processing/Difference_Between_FrameNet_and_PropBank.pdf": { "name": "NLP-Difference Between Frame Net and Prop Bank" },
     "DS/4thyrSem1/Natural_Language_Processing/Natural Language Processing [Ramesh Babu sir notes] unit 1 to 5.pdf.pdf": { "name": "Natural Language Processing-Ramesh Babu Sir Notes (Units 1–5)" },
     "DS/4thyrSem1/Natural_Language_Processing/Natural Language Processing.pdf": { "name": "Natural Language Processing" },
@@ -376,26 +454,53 @@
     "DS/4thyrSem1/Natural_Language_Processing/NLP_Extra_1Mark_Questions (1).docx": { "name": "NLP Extra 1Mark Questions" },
     "DS/4thyrSem1/Natural_Language_Processing/NLP_Mid2_Important_Questions.docx": { "name": "NLP Mid 2 Important Questions" },
     "DS/4thyrSem1/Natural_Language_Processing/NLP_Sem_Full.docx": { "name": "NLP Sem Full" },
+
     "DS/4thyrSem1/Predictive_Analysis/Memory_Palace_method - unit 3 to 4 [mid2].docx": { "name": "PA-Memory Palace method - unit 3 to 4 [mid 2]" },
     "DS/4thyrSem1/Predictive_Analysis/PA_mid2_all2marksqs.docx": { "name": "PA mid 2 all2marksqs" },
     "DS/4thyrSem1/Predictive_Analysis/PA_MID2_all5marksqs.docx": { "name": "PA MID 2 all5marksqs" },
+    "DS/4thyrSem1/Predictive_Analysis/PA_Notes_5Units_SemFull.docx": { "name": "PA Notes 5 Units Sem Full" },
     "DS/4thyrSem1/Predictive_Analysis/PA_Notes_Units_1_to_3.docx": { "name": "PA Notes Units 1 to 3" },
-    "DS/4thyrSem1/Predictive_Analysis/UNIT - V.pptx": { "name": "PA-UNIT V" },
-    "DS/4thyrSem1/Predictive_Analysis/unit-2.pptx": { "name": "PA-Unit 2" },
-    "DS/4thyrSem1/Predictive_Analysis/unit-3.pdf": { "name": "PA-Unit 3" },
-    "DS/4thyrSem1/Predictive_Analysis/unit-4.pdf": { "name": "PA-Unit 4" },
+    "DS/4thyrSem1/Predictive_Analysis/PA_Notes_Units_SemFull.docx": { "name": "PA Notes Units Sem Full" },
+    "DS/4thyrSem1/Predictive_Analysis/PA_Textbook.pdf": { "name": "Applied Predictive Analytics-Dean Abbott (Wiley, 2014)" },
     "DS/4thyrSem1/Predictive_Analysis/unit_1.pdf": { "name": "PA-Unit 1" },
     "DS/4thyrSem1/Predictive_Analysis/unit_1.pptx": { "name": "PA-Unit 1" },
+    "DS/4thyrSem1/Predictive_Analysis/unit-2.pptx": { "name": "PA-Unit 2" },
+    "DS/4thyrSem1/Predictive_Analysis/unit-3.pdf": { "name": "PA-Unit 3" },
     "DS/4thyrSem1/Predictive_Analysis/unit_3.pptx": { "name": "PA-Unit 3" },
-    "DS/4thyrSem1/Predictive_Analysis/unit_3_midterm-2.pptx": { "name": "PA-Unit 3 midterm 2" },
     "DS/4thyrSem1/Predictive_Analysis/unit_3CNN.pdf": { "name": "PA-Unit 3 CNN" },
-    "DS/4thyrSem1/Predictive_Analysis/PA_Textbook.pdf": { "name": "Applied Predictive Analytics-Dean Abbott (Wiley, 2014)" },
-    "DS/4thyrSem1/Web_n_SocialMedia_Analytics/_W&SMA Unit 3& 4.pdf": { "name": "WSMA-Units 3 & 4" },
+    "DS/4thyrSem1/Predictive_Analysis/unit_3_midterm-2.pptx": { "name": "PA-Unit 3 midterm 2" },
+    "DS/4thyrSem1/Predictive_Analysis/unit-4.pdf": { "name": "PA-Unit 4" },
+    "DS/4thyrSem1/Predictive_Analysis/UNIT - V.pptx": { "name": "PA-UNIT V" },
+
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics/Unit 1_additionalmaterial.pdf": { "name": "WSMA-Unit 1 additionalmaterial" },
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics/W&SMA Unit 1  &2.pdf": { "name": "WSMA-Units 1 & 2" },
+    "DS/4thyrSem1/Web_n_SocialMedia_Analytics/_W&SMA Unit 3& 4.pdf": { "name": "WSMA-Units 3 & 4" },
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics/WSMA_Mid2.docx": { "name": "WSMA Mid 2" },
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics/WSMA_SemExam.docx": { "name": "WSMA Sem Exam" },
     "DS/4thyrSem1/Web_n_SocialMedia_Analytics/WSMA_SemExam_wtables.docx": { "name": "WSMA Sem Exam wtables" },
+
+
+    "DS/4thyrSem2/BlockChainTechnology/blockchain-technology(TextBook).pdf": { "name": "Blockchain Technology Textbook" },
+    "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx": { "name": "Blockchain Units III to V Notes with Diagrams" },
+
+
+    "Keys/ai.html": { "name": "AI Key · DS · 3-2", "subject": "AI", "group": "Exam Keys" },
+    "Keys/atcd.html": { "name": "ATCD Key · DS · 3-2", "subject": "Automata Theory & Compiler Design (ATCD)", "group": "Exam Keys" },
+    "Keys/atcdfull.html": { "name": "ATCD Full Key · DS · 3-2", "subject": "Automata Theory & Compiler Design (ATCD)", "group": "Exam Keys" },
+    "Keys/bda.html": { "name": "BDA Key · DS · 3-2", "subject": "Big Data Analysis (BDA)", "group": "Exam Keys" },
+    "Keys/cns.html": { "name": "CNS Key · DS · 3-2", "subject": "Cryptography & Network Security (CNS)", "group": "Exam Keys" },
+    "Keys/data-mining.html": { "name": "Data Mining Key · DS · 4-1", "subject": "Data Mining (DM)", "group": "Exam Keys" },
+    "Keys/dt-ans.html": { "name": "DT Answer Key · DS · 3-2", "subject": "Design Thinking (DT)", "group": "Exam Keys" },
+    "Keys/dt.html": { "name": "DT Key · DS · 3-2", "subject": "Design Thinking (DT)", "group": "Exam Keys" },
+    "Keys/flat.html": { "name": "FLAT Key · CSE · 3-2", "subject": "Formal Languages & Automata Theory (FLAT)", "group": "Exam Keys" },
+    "Keys/flatfull.html": { "name": "FLAT Full Key · CSE · 3-2", "subject": "Formal Languages & Automata Theory (FLAT)", "group": "Exam Keys" },
+    "Keys/ml-ans.html": { "name": "ML Answer Key · DS · 3-2", "subject": "Machine Learning (ML)", "group": "Exam Keys" },
+    "Keys/ml.html": { "name": "ML Key · DS · 3-2", "subject": "Machine Learning (ML)", "group": "Exam Keys" },
+    "Keys/mlxams.html": { "name": "ML Exams Key · DS · 3-2", "subject": "Machine Learning (ML)", "group": "Exam Keys" },
+    "Keys/nlp.html": { "name": "NLP Key · DS · 4-1", "subject": "Natural Language Processing (NLP)", "group": "Exam Keys" },
+    "Keys/predictive-analysis.html": { "name": "PA Mid 1 Exam Key · DS · 4-1", "subject": "Predictive Analysis (PA)", "group": "Exam Keys" },
+    "Keys/wsma.html": { "name": "WSMA Key · DS · 4-1", "subject": "Web & Social Media Analytics (WSMA)", "group": "Exam Keys" },
+
 
     "Lab_Codes/BDA_Lab.pdf": { "name": "BDA Lab", "subject": "Big Data Analysis (BDA)" },
     "Lab_Codes/cns lab record .pdf": { "name": "CNS Lab Record", "subject": "Cryptography & Network Security (CNS)" },
@@ -404,6 +509,11 @@
     "Lab_Codes/NLP_Lab_Notes_3col (1).pdf": { "name": "NLP Lab Notes 3col", "subject": "Natural Language Processing (NLP)" },
     "Lab_Codes/wsma.txt": { "name": "WSMA-wsma.txt", "subject": "Web & Social Media Analytics (WSMA)" },
     "Lab_Codes/wsmafinal.txt": { "name": "WSMA-wsmafinal.txt", "subject": "Web & Social Media Analytics (WSMA)" },
+
+
+    "Placement_Cell/Numpy1_LectureNotes.pdf": { "name": "Numpy1 Lecture Notes" },
+    "Placement_Cell/Numpy2_LectureNotes.pdf": { "name": "Numpy2 Lecture Notes" },
+
 
     "PYQs/2023-2027 batch papers/CSE/ImageProcessing_2025_SemPaper.pdf": { "name": "IP Sem Paper - 2025 (3rd Year Sem 1)", "subject": "Image Processing (IP)" },
     "PYQs/2023-2027 batch papers/CSE/NLP EXAM KEY BOOKLET.pdf": { "name": "NLP EXAM KEY BOOKLET" },
@@ -414,22 +524,6 @@
     "PYQs/2023-2027 batch papers/DS/CNS Mids and Sem [year 2025].pdf": { "name": "CNS Mids and Sem Papers-2025", "subject": "Cryptography & Network Security (CNS)" },
     "PYQs/2023-2027 batch papers/DS/mid1labexam_PA_2026yr_4thyrsem1.pdf": { "name": "PA Mid 1 Lab Exam-2026 (4th Year Sem 1)", "subject": "Predictive Analysis (PA)" },
 
-    "Keys/flat.html": { "name": "FLAT Key · CSE · 3-2", "subject": "Formal Languages & Automata Theory (FLAT)", "group": "Exam Keys" },
-    "Keys/flatfull.html": { "name": "FLAT Full Key · CSE · 3-2", "subject": "Formal Languages & Automata Theory (FLAT)", "group": "Exam Keys" },
-    "Keys/ai.html": { "name": "AI Key · DS · 3-2", "subject": "AI", "group": "Exam Keys" },
-    "Keys/atcd.html": { "name": "ATCD Key · DS · 3-2", "subject": "Automata Theory & Compiler Design (ATCD)", "group": "Exam Keys" },
-    "Keys/atcdfull.html": { "name": "ATCD Full Key · DS · 3-2", "subject": "Automata Theory & Compiler Design (ATCD)", "group": "Exam Keys" },
-    "Keys/bda.html": { "name": "BDA Key · DS · 3-2", "subject": "Big Data Analysis (BDA)", "group": "Exam Keys" },
-    "Keys/cns.html": { "name": "CNS Key · DS · 3-2", "subject": "Cryptography & Network Security (CNS)", "group": "Exam Keys" },
-    "Keys/dt.html": { "name": "DT Key · DS · 3-2", "subject": "Design Thinking (DT)", "group": "Exam Keys" },
-    "Keys/dt-ans.html": { "name": "DT Answer Key · DS · 3-2", "subject": "Design Thinking (DT)", "group": "Exam Keys" },
-    "Keys/ml.html": { "name": "ML Key · DS · 3-2", "subject": "Machine Learning (ML)", "group": "Exam Keys" },
-    "Keys/ml-ans.html": { "name": "ML Answer Key · DS · 3-2", "subject": "Machine Learning (ML)", "group": "Exam Keys" },
-    "Keys/mlxams.html": { "name": "ML Exams Key · DS · 3-2", "subject": "Machine Learning (ML)", "group": "Exam Keys" },
-    "Keys/data-mining.html": { "name": "Data Mining Key · DS · 4-1", "subject": "Data Mining (DM)", "group": "Exam Keys" },
-    "Keys/nlp.html": { "name": "NLP Key · DS · 4-1", "subject": "Natural Language Processing (NLP)", "group": "Exam Keys" },
-    "Keys/predictive-analysis.html": { "name": "PA Mid 1 Exam Key · DS · 4-1", "subject": "Predictive Analysis (PA)", "group": "Exam Keys" },
-    "Keys/wsma.html": { "name": "WSMA Key · DS · 4-1", "subject": "Web & Social Media Analytics (WSMA)", "group": "Exam Keys" },
 
     "ZtoA files/Calendars/2nd_3rd_4th_Academic_calendar_2026-27_V1.docx": { "name": "2nd–3rd–4th Academic calendar 2026-27 V1" },
     "ZtoA files/Calendars/AcademicCalendar2025-26.pdf": { "name": "Academic Calendar 2025-26" },
@@ -447,10 +541,8 @@
     "ZtoA files/R22_Syllabus/2nd year B.Tech CSE.docx": { "name": "Syllabus-2nd year B.Tech CSE" },
     "ZtoA files/R22_Syllabus/3rd_4 th year B.Tech CSE DS.docx": { "name": "Syllabus-3rd–4th year B.Tech CSE DS" },
     "ZtoA files/R22_Syllabus/3rd_4 th year B.Tech CSE V1.docx": { "name": "Syllabus-3rd–4th year B.Tech CSE V1" },
+    "ZtoA files/Templates/3rdyrSem1_R_Project_Report_Template.pdf": { "name": "3rd Year Sem 1 R Project Report Template" },
     "ZtoA files/Templates/images-removebg-preview.png": { "name": "Template Image-images-removebg-preview" },
-    "ZtoA files/Templates/PRC-I_Presentation_Template.pptx": { "name": "PRC I Presentation Template" },
-    
-    "Placement_Cell/Numpy1_LectureNotes.pdf": { "name": "Numpy1 Lecture Notes" },
-    "Placement_Cell/Numpy2_LectureNotes.pdf": { "name": "Numpy2 Lecture Notes" }
+    "ZtoA files/Templates/PRC-I_Presentation_Template.pptx": { "name": "PRC I Presentation Template" }
   }
 }

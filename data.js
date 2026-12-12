@@ -8,7 +8,7 @@
     id        unique, URL-safe key
     name      title shown on the card
     subject   subject label (searchable)
-    category  collection id in index.html: CSE | DS | Lab_Codes | PYQs | Keys | ZtoA files | Placement_Cell
+    category  collection id in index.html: CSE | DS | Keys | Lab_Codes | Placement_Cell | PYQs | ZtoA files
     path      path relative to this folder, using forward slashes
     size      file size in bytes
     githubOnly: true  -> no preview; the card links to download the file from GitHub
@@ -272,6 +272,23 @@ window.ARCHIVE_DOCUMENTS = [
 
   // ── CSE · Blockchain Technology (BCT) ───────────────────────────
   {
+    id: "cse-4thyrsem1-blockchaintechnology-bct-case-study-topics-xlsx",
+    name: "BCT Case Study Topics",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/bct-case-study-topics.xlsx",
+    size: 14343,
+    githubOnly: true
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-blockchain-technology-assignment-docx",
+    name: "Blockchain Technology Assignment",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Blockchain Technology Assignment.docx",
+    size: 61111
+  },
+  {
     id: "cse-4thyrsem1-blockchaintechnology-blockchain-technology-textbook-pdf",
     name: "Blockchain Technology Textbook",
     subject: "Blockchain Technology (BCT)",
@@ -287,6 +304,294 @@ window.ARCHIVE_DOCUMENTS = [
     category: "CSE",
     path: "CSE/4thyrSem1/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
     size: 64945
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-bct-classes-1-2-student-notes-docx",
+    name: "BCT Unit 1 Classes 1 2 Student Notes",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/BCT_Classes_1_2_Student_Notes.docx",
+    size: 220904
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-bct-classes-3-4-student-notes-docx",
+    name: "BCT Unit 1 Classes 3 4 Student Notes",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/BCT_Classes_3_4_Student_Notes.docx",
+    size: 672556
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-bct-classes-5-student-notes-cryptocurrency-docx",
+    name: "BCT Unit 1 Class 5 Student Notes Cryptocurrency",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/BCT_Classes_5_Student_Notes_Cryptocurrency.docx",
+    size: 112040
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-class1-why-blockchain-pptx",
+    name: "BCT Unit 1 Class 1 Why Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class1_Why_Blockchain.pptx",
+    size: 135980
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-class2-origin-evolution-components-pptx",
+    name: "BCT Unit 1 Class 2 Origin Evolution Components",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class2_Origin_Evolution_Components.pptx",
+    size: 167597
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-class3-4-blockchain-fundamentals-pptx",
+    name: "BCT Unit 1 Class 3 4 Blockchain Fundamentals",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class3_4_Blockchain_Fundamentals.pptx",
+    size: 219371
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-1-class5-cryptocurrency-fundamentals-pptx",
+    name: "BCT Unit 1 Class 5 Cryptocurrency Fundamentals",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 1/Class5_Cryptocurrency_Fundamentals.pptx",
+    size: 123201
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-notes-class-1-ethereum-blockchain-docx",
+    name: "BCT Unit 2 Notes Class 1 Ethereum Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Class 1 - Ethereum Blockchain.docx",
+    size: 73178
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-notes-class-2-ethereum-blockchain-docx",
+    name: "BCT Unit 2 Notes Class 2 Ethereum Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Class 2 - Ethereum Blockchain.docx",
+    size: 181067
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-notes-class-3-ethereum-blockchain-docx",
+    name: "BCT Unit 2 Notes Class 3 Ethereum Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Class 3 - Ethereum Blockchain.docx",
+    size: 416221
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-notes-unit2-bitcoin-mining-pow-notes-docx",
+    name: "BCT Unit 2 Notes Bitcoin Mining PoW",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Unit2_Bitcoin_Mining_PoW_Notes.docx",
+    size: 441812
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-notes-unit2-bitcoin-transactions-utxos-notes-docx",
+    name: "BCT Unit 2 Notes Bitcoin Transactions UTXOs",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Unit2_Bitcoin_Transactions_UTXOs_Notes.docx",
+    size: 867658
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-notes-unit2-public-blockchain-bitcoin-notes-docx",
+    name: "BCT Unit 2 Notes Public Blockchain Bitcoin",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/Notes/Unit2_Public_Blockchain_Bitcoin_Notes.docx",
+    size: 136184
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-pptx-class-1-ethereum-blockchain-pdf",
+    name: "BCT Unit 2 Class 1 Ethereum Blockchain (PDF)",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class 1 - Ethereum Blockchain.pdf",
+    size: 563648
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-pptx-class-1-ethereum-blockchain-pptx",
+    name: "BCT Unit 2 Class 1 Ethereum Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class 1 - Ethereum Blockchain.pptx",
+    size: 541370
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-pptx-class-2-ethereum-blockchain-pptx",
+    name: "BCT Unit 2 Class 2 Ethereum Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class 2 - Ethereum Blockchain.pptx",
+    size: 604038
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-pptx-class-1-public-blockchain-bitcoin-intro-pptx",
+    name: "BCT Unit 2 Class 1 Public Blockchain Bitcoin Intro",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class_1_Public_Blockchain_Bitcoin-Intro.pptx",
+    size: 228718
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-pptx-class-2-bitcoin-pptx",
+    name: "BCT Unit 2 Class 2 Bitcoin",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class_2_Bitcoin.pptx",
+    size: 691417
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-2-pptx-class-3-bitcoin-transactions-utxos-pptx",
+    name: "BCT Unit 2 Class 3 Bitcoin Transactions UTXOs",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 2/PPTX/Class_3_Bitcoin_Transactions_UTXOs.pptx",
+    size: 1151758
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-notes-class1-private-blockchain-docx",
+    name: "BCT Unit 3 Notes Class 1 Private Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class1_Private_Blockchain.docx",
+    size: 43255
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-notes-class2-private-blockchain-docx",
+    name: "BCT Unit 3 Notes Class 2 Private Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class2_Private_Blockchain.docx",
+    size: 674818
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-notes-class3-consortium-blockchain-docx",
+    name: "BCT Unit 3 Notes Class 3 Consortium Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class3_Consortium_Blockchain.docx",
+    size: 508069
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-notes-class4-fabric-ripple-corda-docx",
+    name: "BCT Unit 3 Notes Class 4 Fabric Ripple Corda",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/Class4_Fabric_Ripple_Corda.docx",
+    size: 273547
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-notes-ico-tokenomics-class-notes-docx",
+    name: "BCT Unit 3 Notes ICO Tokenomics",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/Notes/ICO_Tokenomics_Class_Notes.docx",
+    size: 459143
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-pptx-class1-private-blockchain-pptx",
+    name: "BCT Unit 3 Class 1 Private Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class1_Private_Blockchain.pptx",
+    size: 88503
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-pptx-class2-private-blockchain-pptx",
+    name: "BCT Unit 3 Class 2 Private Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class2_Private_Blockchain.pptx",
+    size: 108055
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-pptx-class3-consortium-blockchain-pptx",
+    name: "BCT Unit 3 Class 3 Consortium Blockchain",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class3_Consortium_Blockchain.pptx",
+    size: 517968
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-pptx-class4-fabric-ripple-corda-pptx",
+    name: "BCT Unit 3 Class 4 Fabric Ripple Corda",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/Class4_Fabric_Ripple_Corda.pptx",
+    size: 473774
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-3-pptx-ico-tokenomics-pptx",
+    name: "BCT Unit 3 ICO Tokenomics",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 3/PPTX/ICO_Tokenomics.pptx",
+    size: 197280
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-4-notes-blockchain-security-notes-docx",
+    name: "BCT Unit 4 Notes Blockchain Security",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 4/Notes/Blockchain_Security_Notes.docx",
+    size: 653776
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-4-notes-ch11-limitations-challenges-notes-docx",
+    name: "BCT Unit 4 Notes Ch 11 Limitations Challenges",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 4/Notes/Ch11_Limitations_Challenges_Notes.docx",
+    size: 12849
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-4-pptx-blockchain-ciar-continued-performance-slides-pptx",
+    name: "BCT Unit 4 CIAR Continued Performance Slides",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX/Blockchain_CIAR_Continued_Performance_Slides.pptx",
+    size: 137476
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-4-pptx-blockchain-identity-contracts-fabric-slides-pptx",
+    name: "BCT Unit 4 Identity Contracts Fabric Slides",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX/Blockchain_Identity_Contracts_Fabric_Slides.pptx",
+    size: 130699
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-4-pptx-blockchain-security-slides-pptx",
+    name: "BCT Unit 4 Security Slides",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit 4/PPTX/Blockchain_Security_Slides.pptx",
+    size: 123385
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-test-question-papers-unit1-test-answer-key-docx",
+    name: "BCT Unit 1 Test Answer Key",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit Test Question Papers/Unit1_Test_Answer_Key.docx",
+    size: 13636
+  },
+  {
+    id: "cse-4thyrsem1-blockchaintechnology-unit-test-question-papers-unit-1-test-docx",
+    name: "BCT Unit 1 Test",
+    subject: "Blockchain Technology (BCT)",
+    category: "CSE",
+    path: "CSE/4thyrSem1/BlockChainTechnology/Unit Test Question Papers/Unit_1_Test.docx",
+    size: 10738
   },
 
   // ── CSE · Cryptography & Network Security (CNS) ─────────────────
@@ -2410,7 +2715,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-4thyrsem1-predictive-analysis-pa-notes-5units-semfull-docx",
-    name: "PA Notes 5Units SemFull",
+    name: "PA Notes 5 Units Sem Full",
     subject: "Predictive Analysis (PA)",
     category: "DS",
     path: "DS/4thyrSem1/Predictive_Analysis/PA_Notes_5Units_SemFull.docx",
@@ -2426,7 +2731,7 @@ window.ARCHIVE_DOCUMENTS = [
   },
   {
     id: "ds-4thyrsem1-predictive-analysis-pa-notes-units-semfull-docx",
-    name: "PA Notes Units SemFull",
+    name: "PA Notes Units Sem Full",
     subject: "Predictive Analysis (PA)",
     category: "DS",
     path: "DS/4thyrSem1/Predictive_Analysis/PA_Notes_Units_SemFull.docx",
@@ -2580,148 +2885,6 @@ window.ARCHIVE_DOCUMENTS = [
     category: "DS",
     path: "DS/4thyrSem2/BlockChainTechnology/Blockchain_Units_III_to_V_Notes_with_Diagrams.docx",
     size: 64945
-  },
-
-  // ── Lab_Codes · Big Data Analysis (BDA) ─────────────────────────
-  {
-    id: "lab-codes-bda-lab-pdf",
-    name: "BDA Lab",
-    subject: "Big Data Analysis (BDA)",
-    category: "Lab_Codes",
-    path: "Lab_Codes/BDA_Lab.pdf",
-    size: 45546
-  },
-
-  // ── Lab_Codes · Cryptography & Network Security (CNS) ───────────
-  {
-    id: "lab-codes-cns-lab-record-pdf",
-    name: "CNS Lab Record",
-    subject: "Cryptography & Network Security (CNS)",
-    category: "Lab_Codes",
-    path: "Lab_Codes/cns lab record .pdf",
-    size: 9045295
-  },
-
-  // ── Lab_Codes · Lab Codes ───────────────────────────────────────
-  {
-    id: "lab-codes-files-zip",
-    name: "Lab Files (files.zip)",
-    subject: "Lab Codes",
-    category: "Lab_Codes",
-    path: "Lab_Codes/files.zip",
-    size: 17686,
-    githubOnly: true
-  },
-  {
-    id: "lab-codes-idk-which-subject-is-this-zip",
-    name: "Lab Files-Subject Unknown (zip)",
-    subject: "Lab Codes",
-    category: "Lab_Codes",
-    path: "Lab_Codes/idk which subject is this.zip",
-    size: 17686,
-    githubOnly: true
-  },
-
-  // ── Lab_Codes · Natural Language Processing (NLP) ───────────────
-  {
-    id: "lab-codes-nlp-lab-notes-3col-1-pdf",
-    name: "NLP Lab Notes 3col",
-    subject: "Natural Language Processing (NLP)",
-    category: "Lab_Codes",
-    path: "Lab_Codes/NLP_Lab_Notes_3col (1).pdf",
-    size: 42852
-  },
-
-  // ── Lab_Codes · Web & Social Media Analytics (WSMA) ─────────────
-  {
-    id: "lab-codes-wsma-txt",
-    name: "WSMA-wsma.txt",
-    subject: "Web & Social Media Analytics (WSMA)",
-    category: "Lab_Codes",
-    path: "Lab_Codes/wsma.txt",
-    size: 18414
-  },
-  {
-    id: "lab-codes-wsmafinal-txt",
-    name: "WSMA-wsmafinal.txt",
-    subject: "Web & Social Media Analytics (WSMA)",
-    category: "Lab_Codes",
-    path: "Lab_Codes/wsmafinal.txt",
-    size: 18421
-  },
-
-  // ── PYQs · Image Processing (IP) ────────────────────────────────
-  {
-    id: "pyqs-2023-2027-batch-papers-cse-imageprocessing-2025-sempaper-pdf",
-    name: "IP Sem Paper - 2025 (3rd Year Sem 1)",
-    subject: "Image Processing (IP)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/CSE/ImageProcessing_2025_SemPaper.pdf",
-    size: 690015
-  },
-
-  // ── PYQs · Natural Language Processing (NLP) ────────────────────
-  {
-    id: "pyqs-2023-2027-batch-papers-cse-nlp-exam-key-booklet-pdf",
-    name: "NLP EXAM KEY BOOKLET",
-    subject: "Natural Language Processing (NLP)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/CSE/NLP EXAM KEY BOOKLET.pdf",
-    size: 192816
-  },
-  {
-    id: "pyqs-2023-2027-batch-papers-cse-nlp-mid-1-pdf",
-    name: "NLP MID 1",
-    subject: "Natural Language Processing (NLP)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/CSE/NLP MID-1.pdf",
-    size: 4601511
-  },
-  {
-    id: "pyqs-2023-2027-batch-papers-cse-nlp-mids-question-paper-pdf",
-    name: "NLP mids question paper",
-    subject: "Natural Language Processing (NLP)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/CSE/NLP mids question paper.pdf",
-    size: 952689
-  },
-  {
-    id: "pyqs-2023-2027-batch-papers-cse-question-bank-nlp-mid1-pdf",
-    name: "Question bank NLP mid 1",
-    subject: "Natural Language Processing (NLP)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/CSE/question bank_nlp_mid1.pdf",
-    size: 101700
-  },
-
-  // ── PYQs · Analysis & Design of Algorithms (ADA) ────────────────
-  {
-    id: "pyqs-2023-2027-batch-papers-ds-ada-2025-mid2-jpg",
-    name: "ADA Mid 2-2025 (image)",
-    subject: "Analysis & Design of Algorithms (ADA)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/DS/ADA_2025_mid2.jpg",
-    size: 76398
-  },
-
-  // ── PYQs · Cryptography & Network Security (CNS) ────────────────
-  {
-    id: "pyqs-2023-2027-batch-papers-ds-cns-mids-and-sem-year-2025-pdf",
-    name: "CNS Mids and Sem Papers-2025",
-    subject: "Cryptography & Network Security (CNS)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/DS/CNS Mids and Sem [year 2025].pdf",
-    size: 480938
-  },
-
-  // ── PYQs · Predictive Analysis (PA) ─────────────────────────────
-  {
-    id: "pyqs-2023-2027-batch-papers-ds-mid1labexam-pa-2026yr-4thyrsem1-pdf",
-    name: "PA Mid 1 Lab Exam-2026 (4th Year Sem 1)",
-    subject: "Predictive Analysis (PA)",
-    category: "PYQs",
-    path: "PYQs/2023-2027 batch papers/DS/mid1labexam_PA_2026yr_4thyrsem1.pdf",
-    size: 83086
   },
 
   // ── Keys · AI ───────────────────────────────────────────────────
@@ -2890,6 +3053,166 @@ window.ARCHIVE_DOCUMENTS = [
     group: "Exam Keys"
   },
 
+  // ── Lab_Codes · Big Data Analysis (BDA) ─────────────────────────
+  {
+    id: "lab-codes-bda-lab-pdf",
+    name: "BDA Lab",
+    subject: "Big Data Analysis (BDA)",
+    category: "Lab_Codes",
+    path: "Lab_Codes/BDA_Lab.pdf",
+    size: 45546
+  },
+
+  // ── Lab_Codes · Cryptography & Network Security (CNS) ───────────
+  {
+    id: "lab-codes-cns-lab-record-pdf",
+    name: "CNS Lab Record",
+    subject: "Cryptography & Network Security (CNS)",
+    category: "Lab_Codes",
+    path: "Lab_Codes/cns lab record .pdf",
+    size: 9045295
+  },
+
+  // ── Lab_Codes · Lab Codes ───────────────────────────────────────
+  {
+    id: "lab-codes-files-zip",
+    name: "Lab Files (files.zip)",
+    subject: "Lab Codes",
+    category: "Lab_Codes",
+    path: "Lab_Codes/files.zip",
+    size: 17686,
+    githubOnly: true
+  },
+  {
+    id: "lab-codes-idk-which-subject-is-this-zip",
+    name: "Lab Files-Subject Unknown (zip)",
+    subject: "Lab Codes",
+    category: "Lab_Codes",
+    path: "Lab_Codes/idk which subject is this.zip",
+    size: 17686,
+    githubOnly: true
+  },
+
+  // ── Lab_Codes · Natural Language Processing (NLP) ───────────────
+  {
+    id: "lab-codes-nlp-lab-notes-3col-1-pdf",
+    name: "NLP Lab Notes 3col",
+    subject: "Natural Language Processing (NLP)",
+    category: "Lab_Codes",
+    path: "Lab_Codes/NLP_Lab_Notes_3col (1).pdf",
+    size: 42852
+  },
+
+  // ── Lab_Codes · Web & Social Media Analytics (WSMA) ─────────────
+  {
+    id: "lab-codes-wsma-txt",
+    name: "WSMA-wsma.txt",
+    subject: "Web & Social Media Analytics (WSMA)",
+    category: "Lab_Codes",
+    path: "Lab_Codes/wsma.txt",
+    size: 18414
+  },
+  {
+    id: "lab-codes-wsmafinal-txt",
+    name: "WSMA-wsmafinal.txt",
+    subject: "Web & Social Media Analytics (WSMA)",
+    category: "Lab_Codes",
+    path: "Lab_Codes/wsmafinal.txt",
+    size: 18421
+  },
+
+  // ── Placement_Cell · Placement Cell 2026 ────────────────────────
+  {
+    id: "placement-cell-numpy1-lecturenotes-pdf",
+    name: "Numpy1 Lecture Notes",
+    subject: "Placement Cell 2026",
+    category: "Placement_Cell",
+    path: "Placement_Cell/Numpy1_LectureNotes.pdf",
+    size: 398095
+  },
+  {
+    id: "placement-cell-numpy2-lecturenotes-pdf",
+    name: "Numpy2 Lecture Notes",
+    subject: "Placement Cell 2026",
+    category: "Placement_Cell",
+    path: "Placement_Cell/Numpy2_LectureNotes.pdf",
+    size: 499915
+  },
+
+  // ── PYQs · Image Processing (IP) ────────────────────────────────
+  {
+    id: "pyqs-2023-2027-batch-papers-cse-imageprocessing-2025-sempaper-pdf",
+    name: "IP Sem Paper - 2025 (3rd Year Sem 1)",
+    subject: "Image Processing (IP)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/CSE/ImageProcessing_2025_SemPaper.pdf",
+    size: 690015
+  },
+
+  // ── PYQs · Natural Language Processing (NLP) ────────────────────
+  {
+    id: "pyqs-2023-2027-batch-papers-cse-nlp-exam-key-booklet-pdf",
+    name: "NLP EXAM KEY BOOKLET",
+    subject: "Natural Language Processing (NLP)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/CSE/NLP EXAM KEY BOOKLET.pdf",
+    size: 192816
+  },
+  {
+    id: "pyqs-2023-2027-batch-papers-cse-nlp-mid-1-pdf",
+    name: "NLP MID 1",
+    subject: "Natural Language Processing (NLP)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/CSE/NLP MID-1.pdf",
+    size: 4601511
+  },
+  {
+    id: "pyqs-2023-2027-batch-papers-cse-nlp-mids-question-paper-pdf",
+    name: "NLP mids question paper",
+    subject: "Natural Language Processing (NLP)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/CSE/NLP mids question paper.pdf",
+    size: 952689
+  },
+  {
+    id: "pyqs-2023-2027-batch-papers-cse-question-bank-nlp-mid1-pdf",
+    name: "Question bank NLP mid 1",
+    subject: "Natural Language Processing (NLP)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/CSE/question bank_nlp_mid1.pdf",
+    size: 101700
+  },
+
+  // ── PYQs · Analysis & Design of Algorithms (ADA) ────────────────
+  {
+    id: "pyqs-2023-2027-batch-papers-ds-ada-2025-mid2-jpg",
+    name: "ADA Mid 2-2025 (image)",
+    subject: "Analysis & Design of Algorithms (ADA)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/DS/ADA_2025_mid2.jpg",
+    size: 76398
+  },
+
+  // ── PYQs · Cryptography & Network Security (CNS) ────────────────
+  {
+    id: "pyqs-2023-2027-batch-papers-ds-cns-mids-and-sem-year-2025-pdf",
+    name: "CNS Mids and Sem Papers-2025",
+    subject: "Cryptography & Network Security (CNS)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/DS/CNS Mids and Sem [year 2025].pdf",
+    size: 480938
+  },
+
+  // ── PYQs · Predictive Analysis (PA) ─────────────────────────────
+  {
+    id: "pyqs-2023-2027-batch-papers-ds-mid1labexam-pa-2026yr-4thyrsem1-pdf",
+    name: "PA Mid 1 Lab Exam-2026 (4th Year Sem 1)",
+    subject: "Predictive Analysis (PA)",
+    category: "PYQs",
+    path: "PYQs/2023-2027 batch papers/DS/mid1labexam_PA_2026yr_4thyrsem1.pdf",
+    size: 83086
+  },
+
   // ── ZtoA files · Academic Calendars ─────────────────────────────
   {
     id: "ztoa-files-calendars-2nd-3rd-4th-academic-calendar-2026-27-v1-docx",
@@ -3027,7 +3350,7 @@ window.ARCHIVE_DOCUMENTS = [
   // ── ZtoA files · Templates ──────────────────────────────────────
   {
     id: "ztoa-files-templates-3rdyrsem1-r-project-report-template-pdf",
-    name: "3rdyrSem1 R Project Report Template",
+    name: "3rd Year Sem 1 R Project Report Template",
     subject: "Templates",
     category: "ZtoA files",
     path: "ZtoA files/Templates/3rdyrSem1_R_Project_Report_Template.pdf",
@@ -3048,23 +3371,5 @@ window.ARCHIVE_DOCUMENTS = [
     category: "ZtoA files",
     path: "ZtoA files/Templates/PRC-I_Presentation_Template.pptx",
     size: 8505931
-  },
-
-  // ── Placement_Cell · Placement Cell 2026 ────────────────────────
-  {
-    id: "placement-cell-numpy1-lecturenotes-pdf",
-    name: "Numpy1 Lecture Notes",
-    subject: "Placement Cell 2026",
-    category: "Placement_Cell",
-    path: "Placement_Cell/Numpy1_LectureNotes.pdf",
-    size: 398095
-  },
-  {
-    id: "placement-cell-numpy2-lecturenotes-pdf",
-    name: "Numpy2 Lecture Notes",
-    subject: "Placement Cell 2026",
-    category: "Placement_Cell",
-    path: "Placement_Cell/Numpy2_LectureNotes.pdf",
-    size: 499915
   }
 ];
