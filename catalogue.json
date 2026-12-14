@@ -77,7 +77,7 @@
 
     "Lab_Codes": "Lab Codes",
 
-    "Placement_Cell": "Placement Cell 2026",
+    "Placement_Cell/Dec_2026": "Placement Cell 2026",
 
     "PYQs/2023-2027 batch papers/CSE": "Natural Language Processing (NLP)",
 
@@ -511,8 +511,10 @@
     "Lab_Codes/wsmafinal.txt": { "name": "WSMA-wsmafinal.txt", "subject": "Web & Social Media Analytics (WSMA)" },
 
 
-    "Placement_Cell/Numpy1_LectureNotes.pdf": { "name": "Numpy1 Lecture Notes" },
-    "Placement_Cell/Numpy2_LectureNotes.pdf": { "name": "Numpy2 Lecture Notes" },
+    "Placement_Cell/Dec_2026/Numpy1_LectureNotes.pdf": { "name": "Numpy - 1 Lecture Notes" },
+    "Placement_Cell/Dec_2026/Numpy2_LectureNotes.pdf": { "name": "Numpy - 2 Lecture Notes" },
+    "Placement_Cell/Dec_2026/Pandas1_LectureNotes.pdf": { "name": "Pandas - 1 Lecture Notes" },
+    "Placement_Cell/Dec_2026/Pandas2_LectureNotes.pdf": { "name": "Pandas - 2 Lecture Notes" },  
 
 
     "PYQs/2023-2027 batch papers/CSE/ImageProcessing_2025_SemPaper.pdf": { "name": "IP Sem Paper - 2025 (3rd Year Sem 1)", "subject": "Image Processing (IP)" },

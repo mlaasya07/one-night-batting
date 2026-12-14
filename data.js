@@ -3123,20 +3123,36 @@ window.ARCHIVE_DOCUMENTS = [
 
   // ── Placement_Cell · Placement Cell 2026 ────────────────────────
   {
-    id: "placement-cell-numpy1-lecturenotes-pdf",
-    name: "Numpy1 Lecture Notes",
+    id: "placement-cell-dec-2026-numpy1-lecturenotes-pdf",
+    name: "Numpy - 1 Lecture Notes",
     subject: "Placement Cell 2026",
     category: "Placement_Cell",
-    path: "Placement_Cell/Numpy1_LectureNotes.pdf",
+    path: "Placement_Cell/Dec_2026/Numpy1_LectureNotes.pdf",
     size: 398095
   },
   {
-    id: "placement-cell-numpy2-lecturenotes-pdf",
-    name: "Numpy2 Lecture Notes",
+    id: "placement-cell-dec-2026-numpy2-lecturenotes-pdf",
+    name: "Numpy - 2 Lecture Notes",
     subject: "Placement Cell 2026",
     category: "Placement_Cell",
-    path: "Placement_Cell/Numpy2_LectureNotes.pdf",
+    path: "Placement_Cell/Dec_2026/Numpy2_LectureNotes.pdf",
     size: 499915
+  },
+  {
+    id: "placement-cell-dec-2026-pandas1-lecturenotes-pdf",
+    name: "Pandas - 1 Lecture Notes",
+    subject: "Placement Cell 2026",
+    category: "Placement_Cell",
+    path: "Placement_Cell/Dec_2026/Pandas1_LectureNotes.pdf",
+    size: 1199227
+  },
+  {
+    id: "placement-cell-dec-2026-pandas2-lecturenotes-pdf",
+    name: "Pandas - 2 Lecture Notes",
+    subject: "Placement Cell 2026",
+    category: "Placement_Cell",
+    path: "Placement_Cell/Dec_2026/Pandas2_LectureNotes.pdf",
+    size: 1303214
   },
 
   // ── PYQs · Image Processing (IP) ────────────────────────────────
